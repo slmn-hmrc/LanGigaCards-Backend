@@ -2864,6 +2864,41 @@ namespace VocabGrid.Migrations
                     b.ToTable("QuizSessionAnswers");
                 });
 
+            modelBuilder.Entity("VocabGrid.Entities.RefreshToken", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("ExpiresAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("RevokedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("TokenHash")
+                        .IsRequired()
+                        .HasMaxLength(44)
+                        .HasColumnType("nvarchar(44)");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("TokenHash")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "ExpiresAt");
+
+                    b.ToTable("RefreshTokens");
+                });
+
             modelBuilder.Entity("VocabGrid.Entities.StudyActivity", b =>
                 {
                     b.Property<long>("Id")
@@ -3140,13 +3175,6 @@ namespace VocabGrid.Migrations
                         .IsRequired()
                         .HasMaxLength(256)
                         .HasColumnType("nvarchar(256)");
-
-                    b.Property<string>("RefreshToken")
-                        .HasMaxLength(512)
-                        .HasColumnType("nvarchar(512)");
-
-                    b.Property<DateTime?>("RefreshTokenExpiryTime")
-                        .HasColumnType("datetime2");
 
                     b.Property<string>("TargetLanguage")
                         .IsRequired()
@@ -7724,6 +7752,17 @@ namespace VocabGrid.Migrations
                     b.Navigation("SelectedOption");
                 });
 
+            modelBuilder.Entity("VocabGrid.Entities.RefreshToken", b =>
+                {
+                    b.HasOne("VocabGrid.Entities.User", "User")
+                        .WithMany("RefreshTokens")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("VocabGrid.Entities.StudyActivity", b =>
                 {
                     b.HasOne("VocabGrid.Entities.Deck", "Deck")
@@ -7953,6 +7992,8 @@ namespace VocabGrid.Migrations
                     b.Navigation("PasswordResetTokens");
 
                     b.Navigation("QuizSessions");
+
+                    b.Navigation("RefreshTokens");
 
                     b.Navigation("Settings");
 
