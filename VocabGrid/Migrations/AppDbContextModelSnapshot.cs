@@ -263,6 +263,6341 @@ namespace VocabGrid.Migrations
                         });
                 });
 
+            modelBuilder.Entity("VocabGrid.Entities.Concept", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int?>("CategoryId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Key")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("nvarchar(60)");
+
+                    b.Property<string>("Level")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<int>("OrderIndex")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Key")
+                        .IsUnique();
+
+                    b.HasIndex("CategoryId", "OrderIndex");
+
+                    b.ToTable("Concepts", t =>
+                        {
+                            t.HasCheckConstraint("CK_Concept_KeyNotBlank", "LEN(LTRIM(RTRIM([Key]))) > 0");
+
+                            t.HasCheckConstraint("CK_Concept_Level", "[Level] IN ('A1', 'A2', 'B1', 'B2', 'C1', 'C2')");
+
+                            t.HasCheckConstraint("CK_Concept_OrderIndex", "[OrderIndex] >= 0");
+                        });
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            CategoryId = 12,
+                            Key = "greetings_hello",
+                            Level = "A1",
+                            OrderIndex = 1
+                        },
+                        new
+                        {
+                            Id = 2,
+                            CategoryId = 12,
+                            Key = "greetings_good_morning",
+                            Level = "A1",
+                            OrderIndex = 2
+                        },
+                        new
+                        {
+                            Id = 3,
+                            CategoryId = 12,
+                            Key = "greetings_good_evening",
+                            Level = "A1",
+                            OrderIndex = 3
+                        },
+                        new
+                        {
+                            Id = 4,
+                            CategoryId = 12,
+                            Key = "greetings_good_night",
+                            Level = "A1",
+                            OrderIndex = 4
+                        },
+                        new
+                        {
+                            Id = 5,
+                            CategoryId = 12,
+                            Key = "greetings_goodbye",
+                            Level = "A1",
+                            OrderIndex = 5
+                        },
+                        new
+                        {
+                            Id = 6,
+                            CategoryId = 12,
+                            Key = "greetings_thank_you",
+                            Level = "A1",
+                            OrderIndex = 6
+                        },
+                        new
+                        {
+                            Id = 7,
+                            CategoryId = 12,
+                            Key = "greetings_please",
+                            Level = "A1",
+                            OrderIndex = 7
+                        },
+                        new
+                        {
+                            Id = 8,
+                            CategoryId = 12,
+                            Key = "greetings_sorry",
+                            Level = "A1",
+                            OrderIndex = 8
+                        },
+                        new
+                        {
+                            Id = 9,
+                            CategoryId = 12,
+                            Key = "greetings_excuse_me",
+                            Level = "A1",
+                            OrderIndex = 9
+                        },
+                        new
+                        {
+                            Id = 10,
+                            CategoryId = 12,
+                            Key = "greetings_yes",
+                            Level = "A1",
+                            OrderIndex = 10
+                        },
+                        new
+                        {
+                            Id = 11,
+                            CategoryId = 12,
+                            Key = "greetings_no",
+                            Level = "A1",
+                            OrderIndex = 11
+                        },
+                        new
+                        {
+                            Id = 12,
+                            CategoryId = 12,
+                            Key = "greetings_welcome",
+                            Level = "A1",
+                            OrderIndex = 12
+                        },
+                        new
+                        {
+                            Id = 13,
+                            CategoryId = 1,
+                            Key = "food_basics_water",
+                            Level = "A1",
+                            OrderIndex = 13
+                        },
+                        new
+                        {
+                            Id = 14,
+                            CategoryId = 1,
+                            Key = "food_basics_bread",
+                            Level = "A1",
+                            OrderIndex = 14
+                        },
+                        new
+                        {
+                            Id = 15,
+                            CategoryId = 1,
+                            Key = "food_basics_milk",
+                            Level = "A1",
+                            OrderIndex = 15
+                        },
+                        new
+                        {
+                            Id = 16,
+                            CategoryId = 1,
+                            Key = "food_basics_tea",
+                            Level = "A1",
+                            OrderIndex = 16
+                        },
+                        new
+                        {
+                            Id = 17,
+                            CategoryId = 1,
+                            Key = "food_basics_coffee",
+                            Level = "A1",
+                            OrderIndex = 17
+                        },
+                        new
+                        {
+                            Id = 18,
+                            CategoryId = 1,
+                            Key = "food_basics_apple",
+                            Level = "A1",
+                            OrderIndex = 18
+                        },
+                        new
+                        {
+                            Id = 19,
+                            CategoryId = 1,
+                            Key = "food_basics_cheese",
+                            Level = "A1",
+                            OrderIndex = 19
+                        },
+                        new
+                        {
+                            Id = 20,
+                            CategoryId = 1,
+                            Key = "food_basics_egg",
+                            Level = "A1",
+                            OrderIndex = 20
+                        },
+                        new
+                        {
+                            Id = 21,
+                            CategoryId = 1,
+                            Key = "food_basics_rice",
+                            Level = "A1",
+                            OrderIndex = 21
+                        },
+                        new
+                        {
+                            Id = 22,
+                            CategoryId = 1,
+                            Key = "food_basics_meat",
+                            Level = "A1",
+                            OrderIndex = 22
+                        },
+                        new
+                        {
+                            Id = 23,
+                            CategoryId = 1,
+                            Key = "food_basics_salt",
+                            Level = "A1",
+                            OrderIndex = 23
+                        },
+                        new
+                        {
+                            Id = 24,
+                            CategoryId = 1,
+                            Key = "food_basics_sugar",
+                            Level = "A1",
+                            OrderIndex = 24
+                        },
+                        new
+                        {
+                            Id = 25,
+                            CategoryId = 5,
+                            Key = "numbers_one",
+                            Level = "A1",
+                            OrderIndex = 25
+                        },
+                        new
+                        {
+                            Id = 26,
+                            CategoryId = 5,
+                            Key = "numbers_two",
+                            Level = "A1",
+                            OrderIndex = 26
+                        },
+                        new
+                        {
+                            Id = 27,
+                            CategoryId = 5,
+                            Key = "numbers_three",
+                            Level = "A1",
+                            OrderIndex = 27
+                        },
+                        new
+                        {
+                            Id = 28,
+                            CategoryId = 5,
+                            Key = "numbers_four",
+                            Level = "A1",
+                            OrderIndex = 28
+                        },
+                        new
+                        {
+                            Id = 29,
+                            CategoryId = 5,
+                            Key = "numbers_five",
+                            Level = "A1",
+                            OrderIndex = 29
+                        },
+                        new
+                        {
+                            Id = 30,
+                            CategoryId = 5,
+                            Key = "numbers_six",
+                            Level = "A1",
+                            OrderIndex = 30
+                        },
+                        new
+                        {
+                            Id = 31,
+                            CategoryId = 5,
+                            Key = "numbers_seven",
+                            Level = "A1",
+                            OrderIndex = 31
+                        },
+                        new
+                        {
+                            Id = 32,
+                            CategoryId = 5,
+                            Key = "numbers_eight",
+                            Level = "A1",
+                            OrderIndex = 32
+                        },
+                        new
+                        {
+                            Id = 33,
+                            CategoryId = 5,
+                            Key = "numbers_nine",
+                            Level = "A1",
+                            OrderIndex = 33
+                        },
+                        new
+                        {
+                            Id = 34,
+                            CategoryId = 5,
+                            Key = "numbers_ten",
+                            Level = "A1",
+                            OrderIndex = 34
+                        },
+                        new
+                        {
+                            Id = 35,
+                            CategoryId = 5,
+                            Key = "numbers_hundred",
+                            Level = "A1",
+                            OrderIndex = 35
+                        },
+                        new
+                        {
+                            Id = 36,
+                            CategoryId = 5,
+                            Key = "numbers_thousand",
+                            Level = "A1",
+                            OrderIndex = 36
+                        },
+                        new
+                        {
+                            Id = 37,
+                            CategoryId = 5,
+                            Key = "time_and_days_today",
+                            Level = "A1",
+                            OrderIndex = 37
+                        },
+                        new
+                        {
+                            Id = 38,
+                            CategoryId = 5,
+                            Key = "time_and_days_tomorrow",
+                            Level = "A1",
+                            OrderIndex = 38
+                        },
+                        new
+                        {
+                            Id = 39,
+                            CategoryId = 5,
+                            Key = "time_and_days_yesterday",
+                            Level = "A1",
+                            OrderIndex = 39
+                        },
+                        new
+                        {
+                            Id = 40,
+                            CategoryId = 5,
+                            Key = "time_and_days_monday",
+                            Level = "A1",
+                            OrderIndex = 40
+                        },
+                        new
+                        {
+                            Id = 41,
+                            CategoryId = 5,
+                            Key = "time_and_days_tuesday",
+                            Level = "A1",
+                            OrderIndex = 41
+                        },
+                        new
+                        {
+                            Id = 42,
+                            CategoryId = 5,
+                            Key = "time_and_days_wednesday",
+                            Level = "A1",
+                            OrderIndex = 42
+                        },
+                        new
+                        {
+                            Id = 43,
+                            CategoryId = 5,
+                            Key = "time_and_days_thursday",
+                            Level = "A1",
+                            OrderIndex = 43
+                        },
+                        new
+                        {
+                            Id = 44,
+                            CategoryId = 5,
+                            Key = "time_and_days_friday",
+                            Level = "A1",
+                            OrderIndex = 44
+                        },
+                        new
+                        {
+                            Id = 45,
+                            CategoryId = 5,
+                            Key = "time_and_days_saturday",
+                            Level = "A1",
+                            OrderIndex = 45
+                        },
+                        new
+                        {
+                            Id = 46,
+                            CategoryId = 5,
+                            Key = "time_and_days_sunday",
+                            Level = "A1",
+                            OrderIndex = 46
+                        },
+                        new
+                        {
+                            Id = 47,
+                            CategoryId = 5,
+                            Key = "time_and_days_week",
+                            Level = "A1",
+                            OrderIndex = 47
+                        },
+                        new
+                        {
+                            Id = 48,
+                            CategoryId = 5,
+                            Key = "time_and_days_month",
+                            Level = "A1",
+                            OrderIndex = 48
+                        },
+                        new
+                        {
+                            Id = 49,
+                            CategoryId = 12,
+                            Key = "family_mother",
+                            Level = "A1",
+                            OrderIndex = 49
+                        },
+                        new
+                        {
+                            Id = 50,
+                            CategoryId = 12,
+                            Key = "family_father",
+                            Level = "A1",
+                            OrderIndex = 50
+                        },
+                        new
+                        {
+                            Id = 51,
+                            CategoryId = 12,
+                            Key = "family_sister",
+                            Level = "A1",
+                            OrderIndex = 51
+                        },
+                        new
+                        {
+                            Id = 52,
+                            CategoryId = 12,
+                            Key = "family_brother",
+                            Level = "A1",
+                            OrderIndex = 52
+                        },
+                        new
+                        {
+                            Id = 53,
+                            CategoryId = 12,
+                            Key = "family_daughter",
+                            Level = "A1",
+                            OrderIndex = 53
+                        },
+                        new
+                        {
+                            Id = 54,
+                            CategoryId = 12,
+                            Key = "family_son",
+                            Level = "A1",
+                            OrderIndex = 54
+                        },
+                        new
+                        {
+                            Id = 55,
+                            CategoryId = 12,
+                            Key = "family_grandmother",
+                            Level = "A1",
+                            OrderIndex = 55
+                        },
+                        new
+                        {
+                            Id = 56,
+                            CategoryId = 12,
+                            Key = "family_grandfather",
+                            Level = "A1",
+                            OrderIndex = 56
+                        },
+                        new
+                        {
+                            Id = 57,
+                            CategoryId = 12,
+                            Key = "family_spouse",
+                            Level = "A1",
+                            OrderIndex = 57
+                        },
+                        new
+                        {
+                            Id = 58,
+                            CategoryId = 12,
+                            Key = "family_child",
+                            Level = "A1",
+                            OrderIndex = 58
+                        },
+                        new
+                        {
+                            Id = 59,
+                            CategoryId = 12,
+                            Key = "family_friend",
+                            Level = "A1",
+                            OrderIndex = 59
+                        },
+                        new
+                        {
+                            Id = 60,
+                            CategoryId = 12,
+                            Key = "family_family",
+                            Level = "A1",
+                            OrderIndex = 60
+                        },
+                        new
+                        {
+                            Id = 61,
+                            CategoryId = 5,
+                            Key = "colours_red",
+                            Level = "A1",
+                            OrderIndex = 61
+                        },
+                        new
+                        {
+                            Id = 62,
+                            CategoryId = 5,
+                            Key = "colours_blue",
+                            Level = "A1",
+                            OrderIndex = 62
+                        },
+                        new
+                        {
+                            Id = 63,
+                            CategoryId = 5,
+                            Key = "colours_green",
+                            Level = "A1",
+                            OrderIndex = 63
+                        },
+                        new
+                        {
+                            Id = 64,
+                            CategoryId = 5,
+                            Key = "colours_yellow",
+                            Level = "A1",
+                            OrderIndex = 64
+                        },
+                        new
+                        {
+                            Id = 65,
+                            CategoryId = 5,
+                            Key = "colours_black",
+                            Level = "A1",
+                            OrderIndex = 65
+                        },
+                        new
+                        {
+                            Id = 66,
+                            CategoryId = 5,
+                            Key = "colours_white",
+                            Level = "A1",
+                            OrderIndex = 66
+                        },
+                        new
+                        {
+                            Id = 67,
+                            CategoryId = 5,
+                            Key = "colours_orange",
+                            Level = "A1",
+                            OrderIndex = 67
+                        },
+                        new
+                        {
+                            Id = 68,
+                            CategoryId = 5,
+                            Key = "colours_purple",
+                            Level = "A1",
+                            OrderIndex = 68
+                        },
+                        new
+                        {
+                            Id = 69,
+                            CategoryId = 5,
+                            Key = "colours_brown",
+                            Level = "A1",
+                            OrderIndex = 69
+                        },
+                        new
+                        {
+                            Id = 70,
+                            CategoryId = 5,
+                            Key = "colours_grey",
+                            Level = "A1",
+                            OrderIndex = 70
+                        },
+                        new
+                        {
+                            Id = 71,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_airport",
+                            Level = "A2",
+                            OrderIndex = 71
+                        },
+                        new
+                        {
+                            Id = 72,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_station",
+                            Level = "A2",
+                            OrderIndex = 72
+                        },
+                        new
+                        {
+                            Id = 73,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_ticket",
+                            Level = "A2",
+                            OrderIndex = 73
+                        },
+                        new
+                        {
+                            Id = 74,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_hotel",
+                            Level = "A2",
+                            OrderIndex = 74
+                        },
+                        new
+                        {
+                            Id = 75,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_left",
+                            Level = "A2",
+                            OrderIndex = 75
+                        },
+                        new
+                        {
+                            Id = 76,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_right",
+                            Level = "A2",
+                            OrderIndex = 76
+                        },
+                        new
+                        {
+                            Id = 77,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_straight",
+                            Level = "A2",
+                            OrderIndex = 77
+                        },
+                        new
+                        {
+                            Id = 78,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_map",
+                            Level = "A2",
+                            OrderIndex = 78
+                        },
+                        new
+                        {
+                            Id = 79,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_luggage",
+                            Level = "A2",
+                            OrderIndex = 79
+                        },
+                        new
+                        {
+                            Id = 80,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_passport",
+                            Level = "A2",
+                            OrderIndex = 80
+                        },
+                        new
+                        {
+                            Id = 81,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_road",
+                            Level = "A2",
+                            OrderIndex = 81
+                        },
+                        new
+                        {
+                            Id = 82,
+                            CategoryId = 2,
+                            Key = "travel_and_directions_bridge",
+                            Level = "A2",
+                            OrderIndex = 82
+                        },
+                        new
+                        {
+                            Id = 83,
+                            CategoryId = 3,
+                            Key = "work_and_school_work",
+                            Level = "A2",
+                            OrderIndex = 83
+                        },
+                        new
+                        {
+                            Id = 84,
+                            CategoryId = 3,
+                            Key = "work_and_school_office",
+                            Level = "A2",
+                            OrderIndex = 84
+                        },
+                        new
+                        {
+                            Id = 85,
+                            CategoryId = 3,
+                            Key = "work_and_school_meeting",
+                            Level = "A2",
+                            OrderIndex = 85
+                        },
+                        new
+                        {
+                            Id = 86,
+                            CategoryId = 5,
+                            Key = "work_and_school_teacher",
+                            Level = "A2",
+                            OrderIndex = 86
+                        },
+                        new
+                        {
+                            Id = 87,
+                            CategoryId = 5,
+                            Key = "work_and_school_student",
+                            Level = "A2",
+                            OrderIndex = 87
+                        },
+                        new
+                        {
+                            Id = 88,
+                            CategoryId = 5,
+                            Key = "work_and_school_school",
+                            Level = "A2",
+                            OrderIndex = 88
+                        },
+                        new
+                        {
+                            Id = 89,
+                            CategoryId = 5,
+                            Key = "work_and_school_book",
+                            Level = "A2",
+                            OrderIndex = 89
+                        },
+                        new
+                        {
+                            Id = 90,
+                            CategoryId = 5,
+                            Key = "work_and_school_pen",
+                            Level = "A2",
+                            OrderIndex = 90
+                        },
+                        new
+                        {
+                            Id = 91,
+                            CategoryId = 5,
+                            Key = "work_and_school_question",
+                            Level = "A2",
+                            OrderIndex = 91
+                        },
+                        new
+                        {
+                            Id = 92,
+                            CategoryId = 5,
+                            Key = "work_and_school_answer",
+                            Level = "A2",
+                            OrderIndex = 92
+                        },
+                        new
+                        {
+                            Id = 93,
+                            CategoryId = 5,
+                            Key = "work_and_school_exam",
+                            Level = "A2",
+                            OrderIndex = 93
+                        },
+                        new
+                        {
+                            Id = 94,
+                            CategoryId = 5,
+                            Key = "work_and_school_homework",
+                            Level = "A2",
+                            OrderIndex = 94
+                        },
+                        new
+                        {
+                            Id = 95,
+                            CategoryId = 10,
+                            Key = "body_and_health_head",
+                            Level = "A2",
+                            OrderIndex = 95
+                        },
+                        new
+                        {
+                            Id = 96,
+                            CategoryId = 10,
+                            Key = "body_and_health_hand",
+                            Level = "A2",
+                            OrderIndex = 96
+                        },
+                        new
+                        {
+                            Id = 97,
+                            CategoryId = 10,
+                            Key = "body_and_health_eye",
+                            Level = "A2",
+                            OrderIndex = 97
+                        },
+                        new
+                        {
+                            Id = 98,
+                            CategoryId = 10,
+                            Key = "body_and_health_ear",
+                            Level = "A2",
+                            OrderIndex = 98
+                        },
+                        new
+                        {
+                            Id = 99,
+                            CategoryId = 10,
+                            Key = "body_and_health_heart",
+                            Level = "A2",
+                            OrderIndex = 99
+                        },
+                        new
+                        {
+                            Id = 100,
+                            CategoryId = 10,
+                            Key = "body_and_health_doctor",
+                            Level = "A2",
+                            OrderIndex = 100
+                        },
+                        new
+                        {
+                            Id = 101,
+                            CategoryId = 10,
+                            Key = "body_and_health_hospital",
+                            Level = "A2",
+                            OrderIndex = 101
+                        },
+                        new
+                        {
+                            Id = 102,
+                            CategoryId = 10,
+                            Key = "body_and_health_medicine",
+                            Level = "A2",
+                            OrderIndex = 102
+                        },
+                        new
+                        {
+                            Id = 103,
+                            CategoryId = 10,
+                            Key = "body_and_health_pain",
+                            Level = "A2",
+                            OrderIndex = 103
+                        },
+                        new
+                        {
+                            Id = 104,
+                            CategoryId = 10,
+                            Key = "body_and_health_fever",
+                            Level = "A2",
+                            OrderIndex = 104
+                        },
+                        new
+                        {
+                            Id = 105,
+                            CategoryId = 10,
+                            Key = "body_and_health_foot",
+                            Level = "A2",
+                            OrderIndex = 105
+                        },
+                        new
+                        {
+                            Id = 106,
+                            CategoryId = 10,
+                            Key = "body_and_health_tooth",
+                            Level = "A2",
+                            OrderIndex = 106
+                        },
+                        new
+                        {
+                            Id = 107,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_house",
+                            Level = "A2",
+                            OrderIndex = 107
+                        },
+                        new
+                        {
+                            Id = 108,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_door",
+                            Level = "A2",
+                            OrderIndex = 108
+                        },
+                        new
+                        {
+                            Id = 109,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_window",
+                            Level = "A2",
+                            OrderIndex = 109
+                        },
+                        new
+                        {
+                            Id = 110,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_kitchen",
+                            Level = "A2",
+                            OrderIndex = 110
+                        },
+                        new
+                        {
+                            Id = 111,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_table",
+                            Level = "A2",
+                            OrderIndex = 111
+                        },
+                        new
+                        {
+                            Id = 112,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_chair",
+                            Level = "A2",
+                            OrderIndex = 112
+                        },
+                        new
+                        {
+                            Id = 113,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_bed",
+                            Level = "A2",
+                            OrderIndex = 113
+                        },
+                        new
+                        {
+                            Id = 114,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_key",
+                            Level = "A2",
+                            OrderIndex = 114
+                        },
+                        new
+                        {
+                            Id = 115,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_room",
+                            Level = "A2",
+                            OrderIndex = 115
+                        },
+                        new
+                        {
+                            Id = 116,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_garden",
+                            Level = "A2",
+                            OrderIndex = 116
+                        },
+                        new
+                        {
+                            Id = 117,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_car",
+                            Level = "A2",
+                            OrderIndex = 117
+                        },
+                        new
+                        {
+                            Id = 118,
+                            CategoryId = 12,
+                            Key = "home_and_daily_life_money",
+                            Level = "A2",
+                            OrderIndex = 118
+                        },
+                        new
+                        {
+                            Id = 119,
+                            CategoryId = 13,
+                            Key = "weather_rain",
+                            Level = "B1",
+                            OrderIndex = 119
+                        },
+                        new
+                        {
+                            Id = 120,
+                            CategoryId = 13,
+                            Key = "weather_snow",
+                            Level = "B1",
+                            OrderIndex = 120
+                        },
+                        new
+                        {
+                            Id = 121,
+                            CategoryId = 13,
+                            Key = "weather_sun",
+                            Level = "B1",
+                            OrderIndex = 121
+                        },
+                        new
+                        {
+                            Id = 122,
+                            CategoryId = 13,
+                            Key = "weather_cloud",
+                            Level = "B1",
+                            OrderIndex = 122
+                        },
+                        new
+                        {
+                            Id = 123,
+                            CategoryId = 13,
+                            Key = "weather_wind",
+                            Level = "B1",
+                            OrderIndex = 123
+                        },
+                        new
+                        {
+                            Id = 124,
+                            CategoryId = 13,
+                            Key = "weather_storm",
+                            Level = "B1",
+                            OrderIndex = 124
+                        },
+                        new
+                        {
+                            Id = 125,
+                            CategoryId = 13,
+                            Key = "weather_fog",
+                            Level = "B1",
+                            OrderIndex = 125
+                        },
+                        new
+                        {
+                            Id = 126,
+                            CategoryId = 13,
+                            Key = "weather_temperature",
+                            Level = "B1",
+                            OrderIndex = 126
+                        },
+                        new
+                        {
+                            Id = 127,
+                            CategoryId = 13,
+                            Key = "weather_umbrella",
+                            Level = "B1",
+                            OrderIndex = 127
+                        },
+                        new
+                        {
+                            Id = 128,
+                            CategoryId = 13,
+                            Key = "weather_season",
+                            Level = "B1",
+                            OrderIndex = 128
+                        },
+                        new
+                        {
+                            Id = 129,
+                            CategoryId = 13,
+                            Key = "weather_warm",
+                            Level = "B1",
+                            OrderIndex = 129
+                        },
+                        new
+                        {
+                            Id = 130,
+                            CategoryId = 13,
+                            Key = "weather_freezing",
+                            Level = "B1",
+                            OrderIndex = 130
+                        },
+                        new
+                        {
+                            Id = 131,
+                            CategoryId = 12,
+                            Key = "feelings_happy",
+                            Level = "B1",
+                            OrderIndex = 131
+                        },
+                        new
+                        {
+                            Id = 132,
+                            CategoryId = 12,
+                            Key = "feelings_sad",
+                            Level = "B1",
+                            OrderIndex = 132
+                        },
+                        new
+                        {
+                            Id = 133,
+                            CategoryId = 12,
+                            Key = "feelings_angry",
+                            Level = "B1",
+                            OrderIndex = 133
+                        },
+                        new
+                        {
+                            Id = 134,
+                            CategoryId = 12,
+                            Key = "feelings_tired",
+                            Level = "B1",
+                            OrderIndex = 134
+                        },
+                        new
+                        {
+                            Id = 135,
+                            CategoryId = 12,
+                            Key = "feelings_afraid",
+                            Level = "B1",
+                            OrderIndex = 135
+                        },
+                        new
+                        {
+                            Id = 136,
+                            CategoryId = 12,
+                            Key = "feelings_surprised",
+                            Level = "B1",
+                            OrderIndex = 136
+                        },
+                        new
+                        {
+                            Id = 137,
+                            CategoryId = 12,
+                            Key = "feelings_excited",
+                            Level = "B1",
+                            OrderIndex = 137
+                        },
+                        new
+                        {
+                            Id = 138,
+                            CategoryId = 12,
+                            Key = "feelings_bored",
+                            Level = "B1",
+                            OrderIndex = 138
+                        },
+                        new
+                        {
+                            Id = 139,
+                            CategoryId = 12,
+                            Key = "feelings_proud",
+                            Level = "B1",
+                            OrderIndex = 139
+                        },
+                        new
+                        {
+                            Id = 140,
+                            CategoryId = 12,
+                            Key = "feelings_calm",
+                            Level = "B1",
+                            OrderIndex = 140
+                        },
+                        new
+                        {
+                            Id = 141,
+                            CategoryId = 12,
+                            Key = "feelings_worried",
+                            Level = "B1",
+                            OrderIndex = 141
+                        },
+                        new
+                        {
+                            Id = 142,
+                            CategoryId = 12,
+                            Key = "feelings_lonely",
+                            Level = "B1",
+                            OrderIndex = 142
+                        },
+                        new
+                        {
+                            Id = 143,
+                            CategoryId = 11,
+                            Key = "shopping_price",
+                            Level = "B1",
+                            OrderIndex = 143
+                        },
+                        new
+                        {
+                            Id = 144,
+                            CategoryId = 11,
+                            Key = "shopping_discount",
+                            Level = "B1",
+                            OrderIndex = 144
+                        },
+                        new
+                        {
+                            Id = 145,
+                            CategoryId = 11,
+                            Key = "shopping_receipt",
+                            Level = "B1",
+                            OrderIndex = 145
+                        },
+                        new
+                        {
+                            Id = 146,
+                            CategoryId = 11,
+                            Key = "shopping_cash",
+                            Level = "B1",
+                            OrderIndex = 146
+                        },
+                        new
+                        {
+                            Id = 147,
+                            CategoryId = 11,
+                            Key = "shopping_size",
+                            Level = "B1",
+                            OrderIndex = 147
+                        },
+                        new
+                        {
+                            Id = 148,
+                            CategoryId = 11,
+                            Key = "shopping_shop",
+                            Level = "B1",
+                            OrderIndex = 148
+                        },
+                        new
+                        {
+                            Id = 149,
+                            CategoryId = 11,
+                            Key = "shopping_customer",
+                            Level = "B1",
+                            OrderIndex = 149
+                        },
+                        new
+                        {
+                            Id = 150,
+                            CategoryId = 11,
+                            Key = "shopping_expensive",
+                            Level = "B1",
+                            OrderIndex = 150
+                        },
+                        new
+                        {
+                            Id = 151,
+                            CategoryId = 11,
+                            Key = "shopping_cheap",
+                            Level = "B1",
+                            OrderIndex = 151
+                        },
+                        new
+                        {
+                            Id = 152,
+                            CategoryId = 11,
+                            Key = "shopping_refund",
+                            Level = "B1",
+                            OrderIndex = 152
+                        },
+                        new
+                        {
+                            Id = 153,
+                            CategoryId = 11,
+                            Key = "shopping_queue",
+                            Level = "B1",
+                            OrderIndex = 153
+                        },
+                        new
+                        {
+                            Id = 154,
+                            CategoryId = 11,
+                            Key = "shopping_delivery",
+                            Level = "B1",
+                            OrderIndex = 154
+                        },
+                        new
+                        {
+                            Id = 155,
+                            CategoryId = 4,
+                            Key = "technology_computer",
+                            Level = "B1",
+                            OrderIndex = 155
+                        },
+                        new
+                        {
+                            Id = 156,
+                            CategoryId = 4,
+                            Key = "technology_screen",
+                            Level = "B1",
+                            OrderIndex = 156
+                        },
+                        new
+                        {
+                            Id = 157,
+                            CategoryId = 4,
+                            Key = "technology_keyboard",
+                            Level = "B1",
+                            OrderIndex = 157
+                        },
+                        new
+                        {
+                            Id = 158,
+                            CategoryId = 4,
+                            Key = "technology_password",
+                            Level = "B1",
+                            OrderIndex = 158
+                        },
+                        new
+                        {
+                            Id = 159,
+                            CategoryId = 4,
+                            Key = "technology_file",
+                            Level = "B1",
+                            OrderIndex = 159
+                        },
+                        new
+                        {
+                            Id = 160,
+                            CategoryId = 4,
+                            Key = "technology_message",
+                            Level = "B1",
+                            OrderIndex = 160
+                        },
+                        new
+                        {
+                            Id = 161,
+                            CategoryId = 4,
+                            Key = "technology_battery",
+                            Level = "B1",
+                            OrderIndex = 161
+                        },
+                        new
+                        {
+                            Id = 162,
+                            CategoryId = 4,
+                            Key = "technology_software",
+                            Level = "B1",
+                            OrderIndex = 162
+                        },
+                        new
+                        {
+                            Id = 163,
+                            CategoryId = 4,
+                            Key = "technology_network",
+                            Level = "B1",
+                            OrderIndex = 163
+                        },
+                        new
+                        {
+                            Id = 164,
+                            CategoryId = 4,
+                            Key = "technology_download",
+                            Level = "B1",
+                            OrderIndex = 164
+                        },
+                        new
+                        {
+                            Id = 165,
+                            CategoryId = 4,
+                            Key = "technology_update",
+                            Level = "B1",
+                            OrderIndex = 165
+                        },
+                        new
+                        {
+                            Id = 166,
+                            CategoryId = 4,
+                            Key = "technology_device",
+                            Level = "B1",
+                            OrderIndex = 166
+                        },
+                        new
+                        {
+                            Id = 167,
+                            CategoryId = 13,
+                            Key = "nature_tree",
+                            Level = "B1",
+                            OrderIndex = 167
+                        },
+                        new
+                        {
+                            Id = 168,
+                            CategoryId = 13,
+                            Key = "nature_flower",
+                            Level = "B1",
+                            OrderIndex = 168
+                        },
+                        new
+                        {
+                            Id = 169,
+                            CategoryId = 13,
+                            Key = "nature_river",
+                            Level = "B1",
+                            OrderIndex = 169
+                        },
+                        new
+                        {
+                            Id = 170,
+                            CategoryId = 13,
+                            Key = "nature_mountain",
+                            Level = "B1",
+                            OrderIndex = 170
+                        },
+                        new
+                        {
+                            Id = 171,
+                            CategoryId = 13,
+                            Key = "nature_sea",
+                            Level = "B1",
+                            OrderIndex = 171
+                        },
+                        new
+                        {
+                            Id = 172,
+                            CategoryId = 13,
+                            Key = "nature_forest",
+                            Level = "B1",
+                            OrderIndex = 172
+                        },
+                        new
+                        {
+                            Id = 173,
+                            CategoryId = 13,
+                            Key = "nature_sky",
+                            Level = "B1",
+                            OrderIndex = 173
+                        },
+                        new
+                        {
+                            Id = 174,
+                            CategoryId = 13,
+                            Key = "nature_stone",
+                            Level = "B1",
+                            OrderIndex = 174
+                        },
+                        new
+                        {
+                            Id = 175,
+                            CategoryId = 13,
+                            Key = "nature_lake",
+                            Level = "B1",
+                            OrderIndex = 175
+                        },
+                        new
+                        {
+                            Id = 176,
+                            CategoryId = 13,
+                            Key = "nature_island",
+                            Level = "B1",
+                            OrderIndex = 176
+                        },
+                        new
+                        {
+                            Id = 177,
+                            CategoryId = 13,
+                            Key = "nature_beach",
+                            Level = "B1",
+                            OrderIndex = 177
+                        },
+                        new
+                        {
+                            Id = 178,
+                            CategoryId = 13,
+                            Key = "nature_valley",
+                            Level = "B1",
+                            OrderIndex = 178
+                        },
+                        new
+                        {
+                            Id = 179,
+                            CategoryId = 9,
+                            Key = "sports_team",
+                            Level = "B2",
+                            OrderIndex = 179
+                        },
+                        new
+                        {
+                            Id = 180,
+                            CategoryId = 9,
+                            Key = "sports_player",
+                            Level = "B2",
+                            OrderIndex = 180
+                        },
+                        new
+                        {
+                            Id = 181,
+                            CategoryId = 9,
+                            Key = "sports_match",
+                            Level = "B2",
+                            OrderIndex = 181
+                        },
+                        new
+                        {
+                            Id = 182,
+                            CategoryId = 9,
+                            Key = "sports_goal",
+                            Level = "B2",
+                            OrderIndex = 182
+                        },
+                        new
+                        {
+                            Id = 183,
+                            CategoryId = 9,
+                            Key = "sports_coach",
+                            Level = "B2",
+                            OrderIndex = 183
+                        },
+                        new
+                        {
+                            Id = 184,
+                            CategoryId = 9,
+                            Key = "sports_training",
+                            Level = "B2",
+                            OrderIndex = 184
+                        },
+                        new
+                        {
+                            Id = 185,
+                            CategoryId = 9,
+                            Key = "sports_score",
+                            Level = "B2",
+                            OrderIndex = 185
+                        },
+                        new
+                        {
+                            Id = 186,
+                            CategoryId = 9,
+                            Key = "sports_stadium",
+                            Level = "B2",
+                            OrderIndex = 186
+                        },
+                        new
+                        {
+                            Id = 187,
+                            CategoryId = 9,
+                            Key = "sports_referee",
+                            Level = "B2",
+                            OrderIndex = 187
+                        },
+                        new
+                        {
+                            Id = 188,
+                            CategoryId = 9,
+                            Key = "sports_victory",
+                            Level = "B2",
+                            OrderIndex = 188
+                        },
+                        new
+                        {
+                            Id = 189,
+                            CategoryId = 9,
+                            Key = "sports_defeat",
+                            Level = "B2",
+                            OrderIndex = 189
+                        },
+                        new
+                        {
+                            Id = 190,
+                            CategoryId = 9,
+                            Key = "sports_injury",
+                            Level = "B2",
+                            OrderIndex = 190
+                        },
+                        new
+                        {
+                            Id = 191,
+                            CategoryId = 7,
+                            Key = "music_and_art_song",
+                            Level = "B2",
+                            OrderIndex = 191
+                        },
+                        new
+                        {
+                            Id = 192,
+                            CategoryId = 7,
+                            Key = "music_and_art_singer",
+                            Level = "B2",
+                            OrderIndex = 192
+                        },
+                        new
+                        {
+                            Id = 193,
+                            CategoryId = 7,
+                            Key = "music_and_art_guitar",
+                            Level = "B2",
+                            OrderIndex = 193
+                        },
+                        new
+                        {
+                            Id = 194,
+                            CategoryId = 7,
+                            Key = "music_and_art_concert",
+                            Level = "B2",
+                            OrderIndex = 194
+                        },
+                        new
+                        {
+                            Id = 195,
+                            CategoryId = 7,
+                            Key = "music_and_art_painting",
+                            Level = "B2",
+                            OrderIndex = 195
+                        },
+                        new
+                        {
+                            Id = 196,
+                            CategoryId = 7,
+                            Key = "music_and_art_artist",
+                            Level = "B2",
+                            OrderIndex = 196
+                        },
+                        new
+                        {
+                            Id = 197,
+                            CategoryId = 7,
+                            Key = "music_and_art_museum",
+                            Level = "B2",
+                            OrderIndex = 197
+                        },
+                        new
+                        {
+                            Id = 198,
+                            CategoryId = 7,
+                            Key = "music_and_art_stage",
+                            Level = "B2",
+                            OrderIndex = 198
+                        },
+                        new
+                        {
+                            Id = 199,
+                            CategoryId = 7,
+                            Key = "music_and_art_rhythm",
+                            Level = "B2",
+                            OrderIndex = 199
+                        },
+                        new
+                        {
+                            Id = 200,
+                            CategoryId = 7,
+                            Key = "music_and_art_audience",
+                            Level = "B2",
+                            OrderIndex = 200
+                        },
+                        new
+                        {
+                            Id = 201,
+                            CategoryId = 7,
+                            Key = "music_and_art_exhibition",
+                            Level = "B2",
+                            OrderIndex = 201
+                        },
+                        new
+                        {
+                            Id = 202,
+                            CategoryId = 7,
+                            Key = "music_and_art_sculpture",
+                            Level = "B2",
+                            OrderIndex = 202
+                        },
+                        new
+                        {
+                            Id = 203,
+                            CategoryId = 1,
+                            Key = "cooking_recipe",
+                            Level = "B2",
+                            OrderIndex = 203
+                        },
+                        new
+                        {
+                            Id = 204,
+                            CategoryId = 1,
+                            Key = "cooking_knife",
+                            Level = "B2",
+                            OrderIndex = 204
+                        },
+                        new
+                        {
+                            Id = 205,
+                            CategoryId = 1,
+                            Key = "cooking_plate",
+                            Level = "B2",
+                            OrderIndex = 205
+                        },
+                        new
+                        {
+                            Id = 206,
+                            CategoryId = 1,
+                            Key = "cooking_spoon",
+                            Level = "B2",
+                            OrderIndex = 206
+                        },
+                        new
+                        {
+                            Id = 207,
+                            CategoryId = 1,
+                            Key = "cooking_fork",
+                            Level = "B2",
+                            OrderIndex = 207
+                        },
+                        new
+                        {
+                            Id = 208,
+                            CategoryId = 1,
+                            Key = "cooking_oven",
+                            Level = "B2",
+                            OrderIndex = 208
+                        },
+                        new
+                        {
+                            Id = 209,
+                            CategoryId = 1,
+                            Key = "cooking_boil",
+                            Level = "B2",
+                            OrderIndex = 209
+                        },
+                        new
+                        {
+                            Id = 210,
+                            CategoryId = 1,
+                            Key = "cooking_fry",
+                            Level = "B2",
+                            OrderIndex = 210
+                        },
+                        new
+                        {
+                            Id = 211,
+                            CategoryId = 1,
+                            Key = "cooking_taste",
+                            Level = "B2",
+                            OrderIndex = 211
+                        },
+                        new
+                        {
+                            Id = 212,
+                            CategoryId = 1,
+                            Key = "cooking_fresh",
+                            Level = "B2",
+                            OrderIndex = 212
+                        },
+                        new
+                        {
+                            Id = 213,
+                            CategoryId = 1,
+                            Key = "cooking_delicious",
+                            Level = "B2",
+                            OrderIndex = 213
+                        },
+                        new
+                        {
+                            Id = 214,
+                            CategoryId = 1,
+                            Key = "cooking_ingredient",
+                            Level = "B2",
+                            OrderIndex = 214
+                        },
+                        new
+                        {
+                            Id = 215,
+                            CategoryId = 3,
+                            Key = "money_and_banking_bank",
+                            Level = "B2",
+                            OrderIndex = 215
+                        },
+                        new
+                        {
+                            Id = 216,
+                            CategoryId = 3,
+                            Key = "money_and_banking_account",
+                            Level = "B2",
+                            OrderIndex = 216
+                        },
+                        new
+                        {
+                            Id = 217,
+                            CategoryId = 3,
+                            Key = "money_and_banking_salary",
+                            Level = "B2",
+                            OrderIndex = 217
+                        },
+                        new
+                        {
+                            Id = 218,
+                            CategoryId = 3,
+                            Key = "money_and_banking_loan",
+                            Level = "B2",
+                            OrderIndex = 218
+                        },
+                        new
+                        {
+                            Id = 219,
+                            CategoryId = 3,
+                            Key = "money_and_banking_invoice",
+                            Level = "B2",
+                            OrderIndex = 219
+                        },
+                        new
+                        {
+                            Id = 220,
+                            CategoryId = 3,
+                            Key = "money_and_banking_payment",
+                            Level = "B2",
+                            OrderIndex = 220
+                        },
+                        new
+                        {
+                            Id = 221,
+                            CategoryId = 3,
+                            Key = "money_and_banking_savings",
+                            Level = "B2",
+                            OrderIndex = 221
+                        },
+                        new
+                        {
+                            Id = 222,
+                            CategoryId = 3,
+                            Key = "money_and_banking_debt",
+                            Level = "B2",
+                            OrderIndex = 222
+                        },
+                        new
+                        {
+                            Id = 223,
+                            CategoryId = 3,
+                            Key = "money_and_banking_budget",
+                            Level = "B2",
+                            OrderIndex = 223
+                        },
+                        new
+                        {
+                            Id = 224,
+                            CategoryId = 3,
+                            Key = "money_and_banking_currency",
+                            Level = "B2",
+                            OrderIndex = 224
+                        },
+                        new
+                        {
+                            Id = 225,
+                            CategoryId = 3,
+                            Key = "money_and_banking_tax",
+                            Level = "B2",
+                            OrderIndex = 225
+                        },
+                        new
+                        {
+                            Id = 226,
+                            CategoryId = 3,
+                            Key = "money_and_banking_transfer",
+                            Level = "B2",
+                            OrderIndex = 226
+                        },
+                        new
+                        {
+                            Id = 227,
+                            CategoryId = 5,
+                            Key = "communication_letter",
+                            Level = "B2",
+                            OrderIndex = 227
+                        },
+                        new
+                        {
+                            Id = 228,
+                            CategoryId = 5,
+                            Key = "communication_conversation",
+                            Level = "B2",
+                            OrderIndex = 228
+                        },
+                        new
+                        {
+                            Id = 229,
+                            CategoryId = 5,
+                            Key = "communication_advice",
+                            Level = "B2",
+                            OrderIndex = 229
+                        },
+                        new
+                        {
+                            Id = 230,
+                            CategoryId = 5,
+                            Key = "communication_news",
+                            Level = "B2",
+                            OrderIndex = 230
+                        },
+                        new
+                        {
+                            Id = 231,
+                            CategoryId = 5,
+                            Key = "communication_story",
+                            Level = "B2",
+                            OrderIndex = 231
+                        },
+                        new
+                        {
+                            Id = 232,
+                            CategoryId = 5,
+                            Key = "communication_opinion",
+                            Level = "B2",
+                            OrderIndex = 232
+                        },
+                        new
+                        {
+                            Id = 233,
+                            CategoryId = 5,
+                            Key = "communication_translation",
+                            Level = "B2",
+                            OrderIndex = 233
+                        },
+                        new
+                        {
+                            Id = 234,
+                            CategoryId = 5,
+                            Key = "communication_speech",
+                            Level = "B2",
+                            OrderIndex = 234
+                        },
+                        new
+                        {
+                            Id = 235,
+                            CategoryId = 5,
+                            Key = "communication_explain",
+                            Level = "B2",
+                            OrderIndex = 235
+                        },
+                        new
+                        {
+                            Id = 236,
+                            CategoryId = 5,
+                            Key = "communication_repeat",
+                            Level = "B2",
+                            OrderIndex = 236
+                        },
+                        new
+                        {
+                            Id = 237,
+                            CategoryId = 5,
+                            Key = "communication_agree",
+                            Level = "B2",
+                            OrderIndex = 237
+                        },
+                        new
+                        {
+                            Id = 238,
+                            CategoryId = 5,
+                            Key = "communication_disagree",
+                            Level = "B2",
+                            OrderIndex = 238
+                        },
+                        new
+                        {
+                            Id = 239,
+                            CategoryId = 15,
+                            Key = "animals_dog",
+                            Level = "A2",
+                            OrderIndex = 239
+                        },
+                        new
+                        {
+                            Id = 240,
+                            CategoryId = 15,
+                            Key = "animals_cat",
+                            Level = "A2",
+                            OrderIndex = 240
+                        },
+                        new
+                        {
+                            Id = 241,
+                            CategoryId = 15,
+                            Key = "animals_bird",
+                            Level = "A2",
+                            OrderIndex = 241
+                        },
+                        new
+                        {
+                            Id = 242,
+                            CategoryId = 15,
+                            Key = "animals_fish",
+                            Level = "A2",
+                            OrderIndex = 242
+                        },
+                        new
+                        {
+                            Id = 243,
+                            CategoryId = 15,
+                            Key = "animals_horse",
+                            Level = "A2",
+                            OrderIndex = 243
+                        },
+                        new
+                        {
+                            Id = 244,
+                            CategoryId = 15,
+                            Key = "animals_sheep",
+                            Level = "A2",
+                            OrderIndex = 244
+                        },
+                        new
+                        {
+                            Id = 245,
+                            CategoryId = 15,
+                            Key = "animals_cow",
+                            Level = "A2",
+                            OrderIndex = 245
+                        },
+                        new
+                        {
+                            Id = 246,
+                            CategoryId = 15,
+                            Key = "animals_chicken",
+                            Level = "A2",
+                            OrderIndex = 246
+                        },
+                        new
+                        {
+                            Id = 247,
+                            CategoryId = 15,
+                            Key = "animals_rabbit",
+                            Level = "A2",
+                            OrderIndex = 247
+                        },
+                        new
+                        {
+                            Id = 248,
+                            CategoryId = 15,
+                            Key = "animals_bear",
+                            Level = "A2",
+                            OrderIndex = 248
+                        },
+                        new
+                        {
+                            Id = 249,
+                            CategoryId = 15,
+                            Key = "animals_wolf",
+                            Level = "A2",
+                            OrderIndex = 249
+                        },
+                        new
+                        {
+                            Id = 250,
+                            CategoryId = 15,
+                            Key = "animals_lion",
+                            Level = "A2",
+                            OrderIndex = 250
+                        },
+                        new
+                        {
+                            Id = 251,
+                            CategoryId = 14,
+                            Key = "science_science",
+                            Level = "B1",
+                            OrderIndex = 251
+                        },
+                        new
+                        {
+                            Id = 252,
+                            CategoryId = 14,
+                            Key = "science_research",
+                            Level = "B1",
+                            OrderIndex = 252
+                        },
+                        new
+                        {
+                            Id = 253,
+                            CategoryId = 14,
+                            Key = "science_experiment",
+                            Level = "B1",
+                            OrderIndex = 253
+                        },
+                        new
+                        {
+                            Id = 254,
+                            CategoryId = 14,
+                            Key = "science_theory",
+                            Level = "B1",
+                            OrderIndex = 254
+                        },
+                        new
+                        {
+                            Id = 255,
+                            CategoryId = 14,
+                            Key = "science_energy",
+                            Level = "B1",
+                            OrderIndex = 255
+                        },
+                        new
+                        {
+                            Id = 256,
+                            CategoryId = 14,
+                            Key = "science_gravity",
+                            Level = "B1",
+                            OrderIndex = 256
+                        },
+                        new
+                        {
+                            Id = 257,
+                            CategoryId = 14,
+                            Key = "science_cell",
+                            Level = "B1",
+                            OrderIndex = 257
+                        },
+                        new
+                        {
+                            Id = 258,
+                            CategoryId = 14,
+                            Key = "science_atom",
+                            Level = "B1",
+                            OrderIndex = 258
+                        },
+                        new
+                        {
+                            Id = 259,
+                            CategoryId = 14,
+                            Key = "science_planet",
+                            Level = "B1",
+                            OrderIndex = 259
+                        },
+                        new
+                        {
+                            Id = 260,
+                            CategoryId = 14,
+                            Key = "science_chemistry",
+                            Level = "B1",
+                            OrderIndex = 260
+                        },
+                        new
+                        {
+                            Id = 261,
+                            CategoryId = 14,
+                            Key = "science_biology",
+                            Level = "B1",
+                            OrderIndex = 261
+                        },
+                        new
+                        {
+                            Id = 262,
+                            CategoryId = 14,
+                            Key = "science_evidence",
+                            Level = "B1",
+                            OrderIndex = 262
+                        },
+                        new
+                        {
+                            Id = 263,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_film",
+                            Level = "B1",
+                            OrderIndex = 263
+                        },
+                        new
+                        {
+                            Id = 264,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_cinema",
+                            Level = "B1",
+                            OrderIndex = 264
+                        },
+                        new
+                        {
+                            Id = 265,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_actor",
+                            Level = "B1",
+                            OrderIndex = 265
+                        },
+                        new
+                        {
+                            Id = 266,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_director",
+                            Level = "B1",
+                            OrderIndex = 266
+                        },
+                        new
+                        {
+                            Id = 267,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_scene",
+                            Level = "B1",
+                            OrderIndex = 267
+                        },
+                        new
+                        {
+                            Id = 268,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_subtitle",
+                            Level = "B1",
+                            OrderIndex = 268
+                        },
+                        new
+                        {
+                            Id = 269,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_comedy",
+                            Level = "B1",
+                            OrderIndex = 269
+                        },
+                        new
+                        {
+                            Id = 270,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_drama",
+                            Level = "B1",
+                            OrderIndex = 270
+                        },
+                        new
+                        {
+                            Id = 271,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_series",
+                            Level = "B1",
+                            OrderIndex = 271
+                        },
+                        new
+                        {
+                            Id = 272,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_episode",
+                            Level = "B1",
+                            OrderIndex = 272
+                        },
+                        new
+                        {
+                            Id = 273,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_ending",
+                            Level = "B1",
+                            OrderIndex = 273
+                        },
+                        new
+                        {
+                            Id = 274,
+                            CategoryId = 6,
+                            Key = "film_and_cinema_character",
+                            Level = "B1",
+                            OrderIndex = 274
+                        },
+                        new
+                        {
+                            Id = 275,
+                            CategoryId = 8,
+                            Key = "gaming_game",
+                            Level = "B1",
+                            OrderIndex = 275
+                        },
+                        new
+                        {
+                            Id = 276,
+                            CategoryId = 8,
+                            Key = "gaming_level",
+                            Level = "B1",
+                            OrderIndex = 276
+                        },
+                        new
+                        {
+                            Id = 277,
+                            CategoryId = 8,
+                            Key = "gaming_console",
+                            Level = "B1",
+                            OrderIndex = 277
+                        },
+                        new
+                        {
+                            Id = 278,
+                            CategoryId = 8,
+                            Key = "gaming_controller",
+                            Level = "B1",
+                            OrderIndex = 278
+                        },
+                        new
+                        {
+                            Id = 279,
+                            CategoryId = 8,
+                            Key = "gaming_mission",
+                            Level = "B1",
+                            OrderIndex = 279
+                        },
+                        new
+                        {
+                            Id = 280,
+                            CategoryId = 8,
+                            Key = "gaming_reward",
+                            Level = "B1",
+                            OrderIndex = 280
+                        },
+                        new
+                        {
+                            Id = 281,
+                            CategoryId = 8,
+                            Key = "gaming_tournament",
+                            Level = "B1",
+                            OrderIndex = 281
+                        },
+                        new
+                        {
+                            Id = 282,
+                            CategoryId = 8,
+                            Key = "gaming_achievement",
+                            Level = "B1",
+                            OrderIndex = 282
+                        },
+                        new
+                        {
+                            Id = 283,
+                            CategoryId = 8,
+                            Key = "gaming_puzzle",
+                            Level = "B1",
+                            OrderIndex = 283
+                        },
+                        new
+                        {
+                            Id = 284,
+                            CategoryId = 8,
+                            Key = "gaming_strategy",
+                            Level = "B1",
+                            OrderIndex = 284
+                        },
+                        new
+                        {
+                            Id = 285,
+                            CategoryId = 8,
+                            Key = "gaming_opponent",
+                            Level = "B1",
+                            OrderIndex = 285
+                        },
+                        new
+                        {
+                            Id = 286,
+                            CategoryId = 8,
+                            Key = "gaming_challenge",
+                            Level = "B1",
+                            OrderIndex = 286
+                        });
+                });
+
+            modelBuilder.Entity("VocabGrid.Entities.ConceptTranslation", b =>
+                {
+                    b.Property<int>("ConceptId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("LanguageCode")
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
+
+                    b.Property<string>("AudioUrl")
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.Property<string>("ExampleSentence")
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.Property<string>("Term")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.HasKey("ConceptId", "LanguageCode");
+
+                    b.HasIndex("LanguageCode");
+
+                    b.ToTable("ConceptTranslations", t =>
+                        {
+                            t.HasCheckConstraint("CK_ConceptTranslation_TermNotBlank", "LEN(LTRIM(RTRIM([Term]))) > 0");
+                        });
+
+                    b.HasData(
+                        new
+                        {
+                            ConceptId = 1,
+                            LanguageCode = "en",
+                            ExampleSentence = "Hello, nice to meet you.",
+                            Term = "Hello"
+                        },
+                        new
+                        {
+                            ConceptId = 1,
+                            LanguageCode = "tr",
+                            Term = "Merhaba"
+                        },
+                        new
+                        {
+                            ConceptId = 2,
+                            LanguageCode = "en",
+                            ExampleSentence = "Good morning, did you sleep well?",
+                            Term = "Good morning"
+                        },
+                        new
+                        {
+                            ConceptId = 2,
+                            LanguageCode = "tr",
+                            Term = "Günaydın"
+                        },
+                        new
+                        {
+                            ConceptId = 3,
+                            LanguageCode = "en",
+                            ExampleSentence = "Good evening, please come in.",
+                            Term = "Good evening"
+                        },
+                        new
+                        {
+                            ConceptId = 3,
+                            LanguageCode = "tr",
+                            Term = "İyi akşamlar"
+                        },
+                        new
+                        {
+                            ConceptId = 4,
+                            LanguageCode = "en",
+                            ExampleSentence = "Good night, see you tomorrow.",
+                            Term = "Good night"
+                        },
+                        new
+                        {
+                            ConceptId = 4,
+                            LanguageCode = "tr",
+                            Term = "İyi geceler"
+                        },
+                        new
+                        {
+                            ConceptId = 5,
+                            LanguageCode = "en",
+                            ExampleSentence = "Goodbye, take care of yourself.",
+                            Term = "Goodbye"
+                        },
+                        new
+                        {
+                            ConceptId = 5,
+                            LanguageCode = "tr",
+                            Term = "Hoşça kal"
+                        },
+                        new
+                        {
+                            ConceptId = 6,
+                            LanguageCode = "en",
+                            ExampleSentence = "Thank you for all your help.",
+                            Term = "Thank you"
+                        },
+                        new
+                        {
+                            ConceptId = 6,
+                            LanguageCode = "tr",
+                            Term = "Teşekkürler"
+                        },
+                        new
+                        {
+                            ConceptId = 7,
+                            LanguageCode = "en",
+                            ExampleSentence = "Please wait here for a moment.",
+                            Term = "Please"
+                        },
+                        new
+                        {
+                            ConceptId = 7,
+                            LanguageCode = "tr",
+                            Term = "Lütfen"
+                        },
+                        new
+                        {
+                            ConceptId = 8,
+                            LanguageCode = "en",
+                            ExampleSentence = "Sorry, I am running late.",
+                            Term = "Sorry"
+                        },
+                        new
+                        {
+                            ConceptId = 8,
+                            LanguageCode = "tr",
+                            Term = "Özür dilerim"
+                        },
+                        new
+                        {
+                            ConceptId = 9,
+                            LanguageCode = "en",
+                            ExampleSentence = "Excuse me, where is the station?",
+                            Term = "Excuse me"
+                        },
+                        new
+                        {
+                            ConceptId = 9,
+                            LanguageCode = "tr",
+                            Term = "Affedersiniz"
+                        },
+                        new
+                        {
+                            ConceptId = 10,
+                            LanguageCode = "en",
+                            ExampleSentence = "Yes, that sounds good to me.",
+                            Term = "Yes"
+                        },
+                        new
+                        {
+                            ConceptId = 10,
+                            LanguageCode = "tr",
+                            Term = "Evet"
+                        },
+                        new
+                        {
+                            ConceptId = 11,
+                            LanguageCode = "en",
+                            ExampleSentence = "No, thank you very much.",
+                            Term = "No"
+                        },
+                        new
+                        {
+                            ConceptId = 11,
+                            LanguageCode = "tr",
+                            Term = "Hayır"
+                        },
+                        new
+                        {
+                            ConceptId = 12,
+                            LanguageCode = "en",
+                            ExampleSentence = "Welcome to our home.",
+                            Term = "Welcome"
+                        },
+                        new
+                        {
+                            ConceptId = 12,
+                            LanguageCode = "tr",
+                            Term = "Hoş geldiniz"
+                        },
+                        new
+                        {
+                            ConceptId = 13,
+                            LanguageCode = "en",
+                            ExampleSentence = "Could I have a glass of water?",
+                            Term = "Water"
+                        },
+                        new
+                        {
+                            ConceptId = 13,
+                            LanguageCode = "tr",
+                            Term = "Su"
+                        },
+                        new
+                        {
+                            ConceptId = 14,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bread is still warm.",
+                            Term = "Bread"
+                        },
+                        new
+                        {
+                            ConceptId = 14,
+                            LanguageCode = "tr",
+                            Term = "Ekmek"
+                        },
+                        new
+                        {
+                            ConceptId = 15,
+                            LanguageCode = "en",
+                            ExampleSentence = "She drinks milk every morning.",
+                            Term = "Milk"
+                        },
+                        new
+                        {
+                            ConceptId = 15,
+                            LanguageCode = "tr",
+                            Term = "Süt"
+                        },
+                        new
+                        {
+                            ConceptId = 16,
+                            LanguageCode = "en",
+                            ExampleSentence = "Would you like a cup of tea?",
+                            Term = "Tea"
+                        },
+                        new
+                        {
+                            ConceptId = 16,
+                            LanguageCode = "tr",
+                            Term = "Çay"
+                        },
+                        new
+                        {
+                            ConceptId = 17,
+                            LanguageCode = "en",
+                            ExampleSentence = "I drink coffee after lunch.",
+                            Term = "Coffee"
+                        },
+                        new
+                        {
+                            ConceptId = 17,
+                            LanguageCode = "tr",
+                            Term = "Kahve"
+                        },
+                        new
+                        {
+                            ConceptId = 18,
+                            LanguageCode = "en",
+                            ExampleSentence = "This apple is very sweet.",
+                            Term = "Apple"
+                        },
+                        new
+                        {
+                            ConceptId = 18,
+                            LanguageCode = "tr",
+                            Term = "Elma"
+                        },
+                        new
+                        {
+                            ConceptId = 19,
+                            LanguageCode = "en",
+                            ExampleSentence = "We bought cheese and olives.",
+                            Term = "Cheese"
+                        },
+                        new
+                        {
+                            ConceptId = 19,
+                            LanguageCode = "tr",
+                            Term = "Peynir"
+                        },
+                        new
+                        {
+                            ConceptId = 20,
+                            LanguageCode = "en",
+                            ExampleSentence = "He ate one egg for breakfast.",
+                            Term = "Egg"
+                        },
+                        new
+                        {
+                            ConceptId = 20,
+                            LanguageCode = "tr",
+                            Term = "Yumurta"
+                        },
+                        new
+                        {
+                            ConceptId = 21,
+                            LanguageCode = "en",
+                            ExampleSentence = "The rice is cooked with butter.",
+                            Term = "Rice"
+                        },
+                        new
+                        {
+                            ConceptId = 21,
+                            LanguageCode = "tr",
+                            Term = "Pirinç"
+                        },
+                        new
+                        {
+                            ConceptId = 22,
+                            LanguageCode = "en",
+                            ExampleSentence = "The meat is on the grill.",
+                            Term = "Meat"
+                        },
+                        new
+                        {
+                            ConceptId = 22,
+                            LanguageCode = "tr",
+                            Term = "Et"
+                        },
+                        new
+                        {
+                            ConceptId = 23,
+                            LanguageCode = "en",
+                            ExampleSentence = "Please pass me the salt.",
+                            Term = "Salt"
+                        },
+                        new
+                        {
+                            ConceptId = 23,
+                            LanguageCode = "tr",
+                            Term = "Tuz"
+                        },
+                        new
+                        {
+                            ConceptId = 24,
+                            LanguageCode = "en",
+                            ExampleSentence = "No sugar in my coffee, thanks.",
+                            Term = "Sugar"
+                        },
+                        new
+                        {
+                            ConceptId = 24,
+                            LanguageCode = "tr",
+                            Term = "Şeker"
+                        },
+                        new
+                        {
+                            ConceptId = 25,
+                            LanguageCode = "en",
+                            ExampleSentence = "I only need one ticket.",
+                            Term = "One"
+                        },
+                        new
+                        {
+                            ConceptId = 25,
+                            LanguageCode = "tr",
+                            Term = "Bir"
+                        },
+                        new
+                        {
+                            ConceptId = 26,
+                            LanguageCode = "en",
+                            ExampleSentence = "We waited two hours.",
+                            Term = "Two"
+                        },
+                        new
+                        {
+                            ConceptId = 26,
+                            LanguageCode = "tr",
+                            Term = "İki"
+                        },
+                        new
+                        {
+                            ConceptId = 27,
+                            LanguageCode = "en",
+                            ExampleSentence = "There are three rooms upstairs.",
+                            Term = "Three"
+                        },
+                        new
+                        {
+                            ConceptId = 27,
+                            LanguageCode = "tr",
+                            Term = "Üç"
+                        },
+                        new
+                        {
+                            ConceptId = 28,
+                            LanguageCode = "en",
+                            ExampleSentence = "The table seats four people.",
+                            Term = "Four"
+                        },
+                        new
+                        {
+                            ConceptId = 28,
+                            LanguageCode = "tr",
+                            Term = "Dört"
+                        },
+                        new
+                        {
+                            ConceptId = 29,
+                            LanguageCode = "en",
+                            ExampleSentence = "The shop opens at five.",
+                            Term = "Five"
+                        },
+                        new
+                        {
+                            ConceptId = 29,
+                            LanguageCode = "tr",
+                            Term = "Beş"
+                        },
+                        new
+                        {
+                            ConceptId = 30,
+                            LanguageCode = "en",
+                            ExampleSentence = "She has six brothers and sisters.",
+                            Term = "Six"
+                        },
+                        new
+                        {
+                            ConceptId = 30,
+                            LanguageCode = "tr",
+                            Term = "Altı"
+                        },
+                        new
+                        {
+                            ConceptId = 31,
+                            LanguageCode = "en",
+                            ExampleSentence = "The week has seven days.",
+                            Term = "Seven"
+                        },
+                        new
+                        {
+                            ConceptId = 31,
+                            LanguageCode = "tr",
+                            Term = "Yedi"
+                        },
+                        new
+                        {
+                            ConceptId = 32,
+                            LanguageCode = "en",
+                            ExampleSentence = "He works eight hours a day.",
+                            Term = "Eight"
+                        },
+                        new
+                        {
+                            ConceptId = 32,
+                            LanguageCode = "tr",
+                            Term = "Sekiz"
+                        },
+                        new
+                        {
+                            ConceptId = 33,
+                            LanguageCode = "en",
+                            ExampleSentence = "The train leaves at nine.",
+                            Term = "Nine"
+                        },
+                        new
+                        {
+                            ConceptId = 33,
+                            LanguageCode = "tr",
+                            Term = "Dokuz"
+                        },
+                        new
+                        {
+                            ConceptId = 34,
+                            LanguageCode = "en",
+                            ExampleSentence = "Give me ten minutes.",
+                            Term = "Ten"
+                        },
+                        new
+                        {
+                            ConceptId = 34,
+                            LanguageCode = "tr",
+                            Term = "On"
+                        },
+                        new
+                        {
+                            ConceptId = 35,
+                            LanguageCode = "en",
+                            ExampleSentence = "The book has a hundred pages.",
+                            Term = "Hundred"
+                        },
+                        new
+                        {
+                            ConceptId = 35,
+                            LanguageCode = "tr",
+                            Term = "Yüz"
+                        },
+                        new
+                        {
+                            ConceptId = 36,
+                            LanguageCode = "en",
+                            ExampleSentence = "A thousand people came.",
+                            Term = "Thousand"
+                        },
+                        new
+                        {
+                            ConceptId = 36,
+                            LanguageCode = "tr",
+                            Term = "Bin"
+                        },
+                        new
+                        {
+                            ConceptId = 37,
+                            LanguageCode = "en",
+                            ExampleSentence = "Today is a busy day.",
+                            Term = "Today"
+                        },
+                        new
+                        {
+                            ConceptId = 37,
+                            LanguageCode = "tr",
+                            Term = "Bugün"
+                        },
+                        new
+                        {
+                            ConceptId = 38,
+                            LanguageCode = "en",
+                            ExampleSentence = "We will finish it tomorrow.",
+                            Term = "Tomorrow"
+                        },
+                        new
+                        {
+                            ConceptId = 38,
+                            LanguageCode = "tr",
+                            Term = "Yarın"
+                        },
+                        new
+                        {
+                            ConceptId = 39,
+                            LanguageCode = "en",
+                            ExampleSentence = "Yesterday it rained all day.",
+                            Term = "Yesterday"
+                        },
+                        new
+                        {
+                            ConceptId = 39,
+                            LanguageCode = "tr",
+                            Term = "Dün"
+                        },
+                        new
+                        {
+                            ConceptId = 40,
+                            LanguageCode = "en",
+                            ExampleSentence = "The course starts on Monday.",
+                            Term = "Monday"
+                        },
+                        new
+                        {
+                            ConceptId = 40,
+                            LanguageCode = "tr",
+                            Term = "Pazartesi"
+                        },
+                        new
+                        {
+                            ConceptId = 41,
+                            LanguageCode = "en",
+                            ExampleSentence = "I have a meeting on Tuesday.",
+                            Term = "Tuesday"
+                        },
+                        new
+                        {
+                            ConceptId = 41,
+                            LanguageCode = "tr",
+                            Term = "Salı"
+                        },
+                        new
+                        {
+                            ConceptId = 42,
+                            LanguageCode = "en",
+                            ExampleSentence = "Wednesday is my day off.",
+                            Term = "Wednesday"
+                        },
+                        new
+                        {
+                            ConceptId = 42,
+                            LanguageCode = "tr",
+                            Term = "Çarşamba"
+                        },
+                        new
+                        {
+                            ConceptId = 43,
+                            LanguageCode = "en",
+                            ExampleSentence = "We travel on Thursday.",
+                            Term = "Thursday"
+                        },
+                        new
+                        {
+                            ConceptId = 43,
+                            LanguageCode = "tr",
+                            Term = "Perşembe"
+                        },
+                        new
+                        {
+                            ConceptId = 44,
+                            LanguageCode = "en",
+                            ExampleSentence = "The office closes early on Friday.",
+                            Term = "Friday"
+                        },
+                        new
+                        {
+                            ConceptId = 44,
+                            LanguageCode = "tr",
+                            Term = "Cuma"
+                        },
+                        new
+                        {
+                            ConceptId = 45,
+                            LanguageCode = "en",
+                            ExampleSentence = "On Saturday we visit my parents.",
+                            Term = "Saturday"
+                        },
+                        new
+                        {
+                            ConceptId = 45,
+                            LanguageCode = "tr",
+                            Term = "Cumartesi"
+                        },
+                        new
+                        {
+                            ConceptId = 46,
+                            LanguageCode = "en",
+                            ExampleSentence = "Sunday is for resting.",
+                            Term = "Sunday"
+                        },
+                        new
+                        {
+                            ConceptId = 46,
+                            LanguageCode = "tr",
+                            Term = "Pazar"
+                        },
+                        new
+                        {
+                            ConceptId = 47,
+                            LanguageCode = "en",
+                            ExampleSentence = "I will be away for a week.",
+                            Term = "Week"
+                        },
+                        new
+                        {
+                            ConceptId = 47,
+                            LanguageCode = "tr",
+                            Term = "Hafta"
+                        },
+                        new
+                        {
+                            ConceptId = 48,
+                            LanguageCode = "en",
+                            ExampleSentence = "The rent is due every month.",
+                            Term = "Month"
+                        },
+                        new
+                        {
+                            ConceptId = 48,
+                            LanguageCode = "tr",
+                            Term = "Ay"
+                        },
+                        new
+                        {
+                            ConceptId = 49,
+                            LanguageCode = "en",
+                            ExampleSentence = "My mother is a teacher.",
+                            Term = "Mother"
+                        },
+                        new
+                        {
+                            ConceptId = 49,
+                            LanguageCode = "tr",
+                            Term = "Anne"
+                        },
+                        new
+                        {
+                            ConceptId = 50,
+                            LanguageCode = "en",
+                            ExampleSentence = "His father works at the hospital.",
+                            Term = "Father"
+                        },
+                        new
+                        {
+                            ConceptId = 50,
+                            LanguageCode = "tr",
+                            Term = "Baba"
+                        },
+                        new
+                        {
+                            ConceptId = 51,
+                            LanguageCode = "en",
+                            ExampleSentence = "My sister lives abroad.",
+                            Term = "Sister"
+                        },
+                        new
+                        {
+                            ConceptId = 51,
+                            LanguageCode = "tr",
+                            Term = "Kız kardeş"
+                        },
+                        new
+                        {
+                            ConceptId = 52,
+                            LanguageCode = "en",
+                            ExampleSentence = "Her brother plays football.",
+                            Term = "Brother"
+                        },
+                        new
+                        {
+                            ConceptId = 52,
+                            LanguageCode = "tr",
+                            Term = "Erkek kardeş"
+                        },
+                        new
+                        {
+                            ConceptId = 53,
+                            LanguageCode = "en",
+                            ExampleSentence = "Their daughter starts school today.",
+                            Term = "Daughter"
+                        },
+                        new
+                        {
+                            ConceptId = 53,
+                            LanguageCode = "tr",
+                            Term = "Kız evlat"
+                        },
+                        new
+                        {
+                            ConceptId = 54,
+                            LanguageCode = "en",
+                            ExampleSentence = "Our son is learning to drive.",
+                            Term = "Son"
+                        },
+                        new
+                        {
+                            ConceptId = 54,
+                            LanguageCode = "tr",
+                            Term = "Oğul"
+                        },
+                        new
+                        {
+                            ConceptId = 55,
+                            LanguageCode = "en",
+                            ExampleSentence = "My grandmother makes wonderful soup.",
+                            Term = "Grandmother"
+                        },
+                        new
+                        {
+                            ConceptId = 55,
+                            LanguageCode = "tr",
+                            Term = "Büyükanne"
+                        },
+                        new
+                        {
+                            ConceptId = 56,
+                            LanguageCode = "en",
+                            ExampleSentence = "Grandfather tells the best stories.",
+                            Term = "Grandfather"
+                        },
+                        new
+                        {
+                            ConceptId = 56,
+                            LanguageCode = "tr",
+                            Term = "Büyükbaba"
+                        },
+                        new
+                        {
+                            ConceptId = 57,
+                            LanguageCode = "en",
+                            ExampleSentence = "My spouse is waiting outside.",
+                            Term = "Spouse"
+                        },
+                        new
+                        {
+                            ConceptId = 57,
+                            LanguageCode = "tr",
+                            Term = "Eş"
+                        },
+                        new
+                        {
+                            ConceptId = 58,
+                            LanguageCode = "en",
+                            ExampleSentence = "The child is asleep.",
+                            Term = "Child"
+                        },
+                        new
+                        {
+                            ConceptId = 58,
+                            LanguageCode = "tr",
+                            Term = "Çocuk"
+                        },
+                        new
+                        {
+                            ConceptId = 59,
+                            LanguageCode = "en",
+                            ExampleSentence = "A friend is coming for dinner.",
+                            Term = "Friend"
+                        },
+                        new
+                        {
+                            ConceptId = 59,
+                            LanguageCode = "tr",
+                            Term = "Arkadaş"
+                        },
+                        new
+                        {
+                            ConceptId = 60,
+                            LanguageCode = "en",
+                            ExampleSentence = "The whole family came together.",
+                            Term = "Family"
+                        },
+                        new
+                        {
+                            ConceptId = 60,
+                            LanguageCode = "tr",
+                            Term = "Aile"
+                        },
+                        new
+                        {
+                            ConceptId = 61,
+                            LanguageCode = "en",
+                            ExampleSentence = "She wore a red coat.",
+                            Term = "Red"
+                        },
+                        new
+                        {
+                            ConceptId = 61,
+                            LanguageCode = "tr",
+                            Term = "Kırmızı"
+                        },
+                        new
+                        {
+                            ConceptId = 62,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sky is clear and blue.",
+                            Term = "Blue"
+                        },
+                        new
+                        {
+                            ConceptId = 62,
+                            LanguageCode = "tr",
+                            Term = "Mavi"
+                        },
+                        new
+                        {
+                            ConceptId = 63,
+                            LanguageCode = "en",
+                            ExampleSentence = "The garden is very green.",
+                            Term = "Green"
+                        },
+                        new
+                        {
+                            ConceptId = 63,
+                            LanguageCode = "tr",
+                            Term = "Yeşil"
+                        },
+                        new
+                        {
+                            ConceptId = 64,
+                            LanguageCode = "en",
+                            ExampleSentence = "He painted the door yellow.",
+                            Term = "Yellow"
+                        },
+                        new
+                        {
+                            ConceptId = 64,
+                            LanguageCode = "tr",
+                            Term = "Sarı"
+                        },
+                        new
+                        {
+                            ConceptId = 65,
+                            LanguageCode = "en",
+                            ExampleSentence = "I bought black shoes.",
+                            Term = "Black"
+                        },
+                        new
+                        {
+                            ConceptId = 65,
+                            LanguageCode = "tr",
+                            Term = "Siyah"
+                        },
+                        new
+                        {
+                            ConceptId = 66,
+                            LanguageCode = "en",
+                            ExampleSentence = "The walls are white.",
+                            Term = "White"
+                        },
+                        new
+                        {
+                            ConceptId = 66,
+                            LanguageCode = "tr",
+                            Term = "Beyaz"
+                        },
+                        new
+                        {
+                            ConceptId = 67,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sunset turned orange.",
+                            Term = "Orange"
+                        },
+                        new
+                        {
+                            ConceptId = 67,
+                            LanguageCode = "tr",
+                            Term = "Turuncu"
+                        },
+                        new
+                        {
+                            ConceptId = 68,
+                            LanguageCode = "en",
+                            ExampleSentence = "These flowers are purple.",
+                            Term = "Purple"
+                        },
+                        new
+                        {
+                            ConceptId = 68,
+                            LanguageCode = "tr",
+                            Term = "Mor"
+                        },
+                        new
+                        {
+                            ConceptId = 69,
+                            LanguageCode = "en",
+                            ExampleSentence = "He has brown eyes.",
+                            Term = "Brown"
+                        },
+                        new
+                        {
+                            ConceptId = 69,
+                            LanguageCode = "tr",
+                            Term = "Kahverengi"
+                        },
+                        new
+                        {
+                            ConceptId = 70,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sky looks grey today.",
+                            Term = "Grey"
+                        },
+                        new
+                        {
+                            ConceptId = 70,
+                            LanguageCode = "tr",
+                            Term = "Gri"
+                        },
+                        new
+                        {
+                            ConceptId = 71,
+                            LanguageCode = "en",
+                            ExampleSentence = "The airport is far from the centre.",
+                            Term = "Airport"
+                        },
+                        new
+                        {
+                            ConceptId = 71,
+                            LanguageCode = "tr",
+                            Term = "Havalimanı"
+                        },
+                        new
+                        {
+                            ConceptId = 72,
+                            LanguageCode = "en",
+                            ExampleSentence = "We met at the station.",
+                            Term = "Station"
+                        },
+                        new
+                        {
+                            ConceptId = 72,
+                            LanguageCode = "tr",
+                            Term = "İstasyon"
+                        },
+                        new
+                        {
+                            ConceptId = 73,
+                            LanguageCode = "en",
+                            ExampleSentence = "I bought a return ticket.",
+                            Term = "Ticket"
+                        },
+                        new
+                        {
+                            ConceptId = 73,
+                            LanguageCode = "tr",
+                            Term = "Bilet"
+                        },
+                        new
+                        {
+                            ConceptId = 74,
+                            LanguageCode = "en",
+                            ExampleSentence = "The hotel is next to the museum.",
+                            Term = "Hotel"
+                        },
+                        new
+                        {
+                            ConceptId = 74,
+                            LanguageCode = "tr",
+                            Term = "Otel"
+                        },
+                        new
+                        {
+                            ConceptId = 75,
+                            LanguageCode = "en",
+                            ExampleSentence = "Turn left at the corner.",
+                            Term = "Left"
+                        },
+                        new
+                        {
+                            ConceptId = 75,
+                            LanguageCode = "tr",
+                            Term = "Sol"
+                        },
+                        new
+                        {
+                            ConceptId = 76,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bank is on your right.",
+                            Term = "Right"
+                        },
+                        new
+                        {
+                            ConceptId = 76,
+                            LanguageCode = "tr",
+                            Term = "Sağ"
+                        },
+                        new
+                        {
+                            ConceptId = 77,
+                            LanguageCode = "en",
+                            ExampleSentence = "Go straight for two streets.",
+                            Term = "Straight"
+                        },
+                        new
+                        {
+                            ConceptId = 77,
+                            LanguageCode = "tr",
+                            Term = "Düz"
+                        },
+                        new
+                        {
+                            ConceptId = 78,
+                            LanguageCode = "en",
+                            ExampleSentence = "Let me look at the map.",
+                            Term = "Map"
+                        },
+                        new
+                        {
+                            ConceptId = 78,
+                            LanguageCode = "tr",
+                            Term = "Harita"
+                        },
+                        new
+                        {
+                            ConceptId = 79,
+                            LanguageCode = "en",
+                            ExampleSentence = "My luggage is still in the car.",
+                            Term = "Luggage"
+                        },
+                        new
+                        {
+                            ConceptId = 79,
+                            LanguageCode = "tr",
+                            Term = "Bavul"
+                        },
+                        new
+                        {
+                            ConceptId = 80,
+                            LanguageCode = "en",
+                            ExampleSentence = "Please show me your passport.",
+                            Term = "Passport"
+                        },
+                        new
+                        {
+                            ConceptId = 80,
+                            LanguageCode = "tr",
+                            Term = "Pasaport"
+                        },
+                        new
+                        {
+                            ConceptId = 81,
+                            LanguageCode = "en",
+                            ExampleSentence = "This road leads to the sea.",
+                            Term = "Road"
+                        },
+                        new
+                        {
+                            ConceptId = 81,
+                            LanguageCode = "tr",
+                            Term = "Yol"
+                        },
+                        new
+                        {
+                            ConceptId = 82,
+                            LanguageCode = "en",
+                            ExampleSentence = "We crossed the old bridge.",
+                            Term = "Bridge"
+                        },
+                        new
+                        {
+                            ConceptId = 82,
+                            LanguageCode = "tr",
+                            Term = "Köprü"
+                        },
+                        new
+                        {
+                            ConceptId = 83,
+                            LanguageCode = "en",
+                            ExampleSentence = "I start work at nine.",
+                            Term = "Work"
+                        },
+                        new
+                        {
+                            ConceptId = 83,
+                            LanguageCode = "tr",
+                            Term = "İş"
+                        },
+                        new
+                        {
+                            ConceptId = 84,
+                            LanguageCode = "en",
+                            ExampleSentence = "Her office is on the third floor.",
+                            Term = "Office"
+                        },
+                        new
+                        {
+                            ConceptId = 84,
+                            LanguageCode = "tr",
+                            Term = "Ofis"
+                        },
+                        new
+                        {
+                            ConceptId = 85,
+                            LanguageCode = "en",
+                            ExampleSentence = "The meeting lasted an hour.",
+                            Term = "Meeting"
+                        },
+                        new
+                        {
+                            ConceptId = 85,
+                            LanguageCode = "tr",
+                            Term = "Toplantı"
+                        },
+                        new
+                        {
+                            ConceptId = 86,
+                            LanguageCode = "en",
+                            ExampleSentence = "Our teacher explained it twice.",
+                            Term = "Teacher"
+                        },
+                        new
+                        {
+                            ConceptId = 86,
+                            LanguageCode = "tr",
+                            Term = "Öğretmen"
+                        },
+                        new
+                        {
+                            ConceptId = 87,
+                            LanguageCode = "en",
+                            ExampleSentence = "Every student needs a notebook.",
+                            Term = "Student"
+                        },
+                        new
+                        {
+                            ConceptId = 87,
+                            LanguageCode = "tr",
+                            Term = "Öğrenci"
+                        },
+                        new
+                        {
+                            ConceptId = 88,
+                            LanguageCode = "en",
+                            ExampleSentence = "The school is closed today.",
+                            Term = "School"
+                        },
+                        new
+                        {
+                            ConceptId = 88,
+                            LanguageCode = "tr",
+                            Term = "Okul"
+                        },
+                        new
+                        {
+                            ConceptId = 89,
+                            LanguageCode = "en",
+                            ExampleSentence = "This book is easy to read.",
+                            Term = "Book"
+                        },
+                        new
+                        {
+                            ConceptId = 89,
+                            LanguageCode = "tr",
+                            Term = "Kitap"
+                        },
+                        new
+                        {
+                            ConceptId = 90,
+                            LanguageCode = "en",
+                            ExampleSentence = "Can I borrow your pen?",
+                            Term = "Pen"
+                        },
+                        new
+                        {
+                            ConceptId = 90,
+                            LanguageCode = "tr",
+                            Term = "Kalem"
+                        },
+                        new
+                        {
+                            ConceptId = 91,
+                            LanguageCode = "en",
+                            ExampleSentence = "That is a good question.",
+                            Term = "Question"
+                        },
+                        new
+                        {
+                            ConceptId = 91,
+                            LanguageCode = "tr",
+                            Term = "Soru"
+                        },
+                        new
+                        {
+                            ConceptId = 92,
+                            LanguageCode = "en",
+                            ExampleSentence = "I do not know the answer.",
+                            Term = "Answer"
+                        },
+                        new
+                        {
+                            ConceptId = 92,
+                            LanguageCode = "tr",
+                            Term = "Cevap"
+                        },
+                        new
+                        {
+                            ConceptId = 93,
+                            LanguageCode = "en",
+                            ExampleSentence = "The exam starts at ten.",
+                            Term = "Exam"
+                        },
+                        new
+                        {
+                            ConceptId = 93,
+                            LanguageCode = "tr",
+                            Term = "Sınav"
+                        },
+                        new
+                        {
+                            ConceptId = 94,
+                            LanguageCode = "en",
+                            ExampleSentence = "He finished his homework early.",
+                            Term = "Homework"
+                        },
+                        new
+                        {
+                            ConceptId = 94,
+                            LanguageCode = "tr",
+                            Term = "Ödev"
+                        },
+                        new
+                        {
+                            ConceptId = 95,
+                            LanguageCode = "en",
+                            ExampleSentence = "My head hurts a little.",
+                            Term = "Head"
+                        },
+                        new
+                        {
+                            ConceptId = 95,
+                            LanguageCode = "tr",
+                            Term = "Baş"
+                        },
+                        new
+                        {
+                            ConceptId = 96,
+                            LanguageCode = "en",
+                            ExampleSentence = "Wash your hands before dinner.",
+                            Term = "Hand"
+                        },
+                        new
+                        {
+                            ConceptId = 96,
+                            LanguageCode = "tr",
+                            Term = "El"
+                        },
+                        new
+                        {
+                            ConceptId = 97,
+                            LanguageCode = "en",
+                            ExampleSentence = "Something is in my eye.",
+                            Term = "Eye"
+                        },
+                        new
+                        {
+                            ConceptId = 97,
+                            LanguageCode = "tr",
+                            Term = "Göz"
+                        },
+                        new
+                        {
+                            ConceptId = 98,
+                            LanguageCode = "en",
+                            ExampleSentence = "He whispered in my ear.",
+                            Term = "Ear"
+                        },
+                        new
+                        {
+                            ConceptId = 98,
+                            LanguageCode = "tr",
+                            Term = "Kulak"
+                        },
+                        new
+                        {
+                            ConceptId = 99,
+                            LanguageCode = "en",
+                            ExampleSentence = "The doctor listened to my heart.",
+                            Term = "Heart"
+                        },
+                        new
+                        {
+                            ConceptId = 99,
+                            LanguageCode = "tr",
+                            Term = "Kalp"
+                        },
+                        new
+                        {
+                            ConceptId = 100,
+                            LanguageCode = "en",
+                            ExampleSentence = "You should see a doctor.",
+                            Term = "Doctor"
+                        },
+                        new
+                        {
+                            ConceptId = 100,
+                            LanguageCode = "tr",
+                            Term = "Doktor"
+                        },
+                        new
+                        {
+                            ConceptId = 101,
+                            LanguageCode = "en",
+                            ExampleSentence = "The hospital is open all night.",
+                            Term = "Hospital"
+                        },
+                        new
+                        {
+                            ConceptId = 101,
+                            LanguageCode = "tr",
+                            Term = "Hastane"
+                        },
+                        new
+                        {
+                            ConceptId = 102,
+                            LanguageCode = "en",
+                            ExampleSentence = "Take this medicine after meals.",
+                            Term = "Medicine"
+                        },
+                        new
+                        {
+                            ConceptId = 102,
+                            LanguageCode = "tr",
+                            Term = "İlaç"
+                        },
+                        new
+                        {
+                            ConceptId = 103,
+                            LanguageCode = "en",
+                            ExampleSentence = "The pain is much better now.",
+                            Term = "Pain"
+                        },
+                        new
+                        {
+                            ConceptId = 103,
+                            LanguageCode = "tr",
+                            Term = "Ağrı"
+                        },
+                        new
+                        {
+                            ConceptId = 104,
+                            LanguageCode = "en",
+                            ExampleSentence = "The child has a fever.",
+                            Term = "Fever"
+                        },
+                        new
+                        {
+                            ConceptId = 104,
+                            LanguageCode = "tr",
+                            Term = "Ateş"
+                        },
+                        new
+                        {
+                            ConceptId = 105,
+                            LanguageCode = "en",
+                            ExampleSentence = "My left foot is swollen.",
+                            Term = "Foot"
+                        },
+                        new
+                        {
+                            ConceptId = 105,
+                            LanguageCode = "tr",
+                            Term = "Ayak"
+                        },
+                        new
+                        {
+                            ConceptId = 106,
+                            LanguageCode = "en",
+                            ExampleSentence = "This tooth has been hurting.",
+                            Term = "Tooth"
+                        },
+                        new
+                        {
+                            ConceptId = 106,
+                            LanguageCode = "tr",
+                            Term = "Diş"
+                        },
+                        new
+                        {
+                            ConceptId = 107,
+                            LanguageCode = "en",
+                            ExampleSentence = "Their house has a red roof.",
+                            Term = "House"
+                        },
+                        new
+                        {
+                            ConceptId = 107,
+                            LanguageCode = "tr",
+                            Term = "Ev"
+                        },
+                        new
+                        {
+                            ConceptId = 108,
+                            LanguageCode = "en",
+                            ExampleSentence = "Please close the door.",
+                            Term = "Door"
+                        },
+                        new
+                        {
+                            ConceptId = 108,
+                            LanguageCode = "tr",
+                            Term = "Kapı"
+                        },
+                        new
+                        {
+                            ConceptId = 109,
+                            LanguageCode = "en",
+                            ExampleSentence = "Open the window for some air.",
+                            Term = "Window"
+                        },
+                        new
+                        {
+                            ConceptId = 109,
+                            LanguageCode = "tr",
+                            Term = "Pencere"
+                        },
+                        new
+                        {
+                            ConceptId = 110,
+                            LanguageCode = "en",
+                            ExampleSentence = "She is cooking in the kitchen.",
+                            Term = "Kitchen"
+                        },
+                        new
+                        {
+                            ConceptId = 110,
+                            LanguageCode = "tr",
+                            Term = "Mutfak"
+                        },
+                        new
+                        {
+                            ConceptId = 111,
+                            LanguageCode = "en",
+                            ExampleSentence = "Put the plates on the table.",
+                            Term = "Table"
+                        },
+                        new
+                        {
+                            ConceptId = 111,
+                            LanguageCode = "tr",
+                            Term = "Masa"
+                        },
+                        new
+                        {
+                            ConceptId = 112,
+                            LanguageCode = "en",
+                            ExampleSentence = "This chair is broken.",
+                            Term = "Chair"
+                        },
+                        new
+                        {
+                            ConceptId = 112,
+                            LanguageCode = "tr",
+                            Term = "Sandalye"
+                        },
+                        new
+                        {
+                            ConceptId = 113,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bed is by the window.",
+                            Term = "Bed"
+                        },
+                        new
+                        {
+                            ConceptId = 113,
+                            LanguageCode = "tr",
+                            Term = "Yatak"
+                        },
+                        new
+                        {
+                            ConceptId = 114,
+                            LanguageCode = "en",
+                            ExampleSentence = "I cannot find my key.",
+                            Term = "Key"
+                        },
+                        new
+                        {
+                            ConceptId = 114,
+                            LanguageCode = "tr",
+                            Term = "Anahtar"
+                        },
+                        new
+                        {
+                            ConceptId = 115,
+                            LanguageCode = "en",
+                            ExampleSentence = "The room is very quiet.",
+                            Term = "Room"
+                        },
+                        new
+                        {
+                            ConceptId = 115,
+                            LanguageCode = "tr",
+                            Term = "Oda"
+                        },
+                        new
+                        {
+                            ConceptId = 116,
+                            LanguageCode = "en",
+                            ExampleSentence = "We had tea in the garden.",
+                            Term = "Garden"
+                        },
+                        new
+                        {
+                            ConceptId = 116,
+                            LanguageCode = "tr",
+                            Term = "Bahçe"
+                        },
+                        new
+                        {
+                            ConceptId = 117,
+                            LanguageCode = "en",
+                            ExampleSentence = "The car will not start.",
+                            Term = "Car"
+                        },
+                        new
+                        {
+                            ConceptId = 117,
+                            LanguageCode = "tr",
+                            Term = "Araba"
+                        },
+                        new
+                        {
+                            ConceptId = 118,
+                            LanguageCode = "en",
+                            ExampleSentence = "I forgot my money at home.",
+                            Term = "Money"
+                        },
+                        new
+                        {
+                            ConceptId = 118,
+                            LanguageCode = "tr",
+                            Term = "Para"
+                        },
+                        new
+                        {
+                            ConceptId = 119,
+                            LanguageCode = "en",
+                            ExampleSentence = "The rain started just after lunch.",
+                            Term = "Rain"
+                        },
+                        new
+                        {
+                            ConceptId = 119,
+                            LanguageCode = "tr",
+                            Term = "Yağmur"
+                        },
+                        new
+                        {
+                            ConceptId = 120,
+                            LanguageCode = "en",
+                            ExampleSentence = "The snow covered the whole garden.",
+                            Term = "Snow"
+                        },
+                        new
+                        {
+                            ConceptId = 120,
+                            LanguageCode = "tr",
+                            Term = "Kar"
+                        },
+                        new
+                        {
+                            ConceptId = 121,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sun came out in the afternoon.",
+                            Term = "Sun"
+                        },
+                        new
+                        {
+                            ConceptId = 121,
+                            LanguageCode = "tr",
+                            Term = "Güneş"
+                        },
+                        new
+                        {
+                            ConceptId = 122,
+                            LanguageCode = "en",
+                            ExampleSentence = "A dark cloud is coming from the west.",
+                            Term = "Cloud"
+                        },
+                        new
+                        {
+                            ConceptId = 122,
+                            LanguageCode = "tr",
+                            Term = "Bulut"
+                        },
+                        new
+                        {
+                            ConceptId = 123,
+                            LanguageCode = "en",
+                            ExampleSentence = "The wind is strong near the coast.",
+                            Term = "Wind"
+                        },
+                        new
+                        {
+                            ConceptId = 123,
+                            LanguageCode = "tr",
+                            Term = "Rüzgâr"
+                        },
+                        new
+                        {
+                            ConceptId = 124,
+                            LanguageCode = "en",
+                            ExampleSentence = "The storm lasted all night.",
+                            Term = "Storm"
+                        },
+                        new
+                        {
+                            ConceptId = 124,
+                            LanguageCode = "tr",
+                            Term = "Fırtına"
+                        },
+                        new
+                        {
+                            ConceptId = 125,
+                            LanguageCode = "en",
+                            ExampleSentence = "Thick fog closed the airport.",
+                            Term = "Fog"
+                        },
+                        new
+                        {
+                            ConceptId = 125,
+                            LanguageCode = "tr",
+                            Term = "Sis"
+                        },
+                        new
+                        {
+                            ConceptId = 126,
+                            LanguageCode = "en",
+                            ExampleSentence = "The temperature drops quickly at night.",
+                            Term = "Temperature"
+                        },
+                        new
+                        {
+                            ConceptId = 126,
+                            LanguageCode = "tr",
+                            Term = "Sıcaklık"
+                        },
+                        new
+                        {
+                            ConceptId = 127,
+                            LanguageCode = "en",
+                            ExampleSentence = "Take an umbrella, it might rain.",
+                            Term = "Umbrella"
+                        },
+                        new
+                        {
+                            ConceptId = 127,
+                            LanguageCode = "tr",
+                            Term = "Şemsiye"
+                        },
+                        new
+                        {
+                            ConceptId = 128,
+                            LanguageCode = "en",
+                            ExampleSentence = "Spring is my favourite season.",
+                            Term = "Season"
+                        },
+                        new
+                        {
+                            ConceptId = 128,
+                            LanguageCode = "tr",
+                            Term = "Mevsim"
+                        },
+                        new
+                        {
+                            ConceptId = 129,
+                            LanguageCode = "en",
+                            ExampleSentence = "The water is warm enough to swim.",
+                            Term = "Warm"
+                        },
+                        new
+                        {
+                            ConceptId = 129,
+                            LanguageCode = "tr",
+                            Term = "Ilık"
+                        },
+                        new
+                        {
+                            ConceptId = 130,
+                            LanguageCode = "en",
+                            ExampleSentence = "It was freezing on the mountain.",
+                            Term = "Freezing"
+                        },
+                        new
+                        {
+                            ConceptId = 130,
+                            LanguageCode = "tr",
+                            Term = "Dondurucu"
+                        },
+                        new
+                        {
+                            ConceptId = 131,
+                            LanguageCode = "en",
+                            ExampleSentence = "She looked happy with the result.",
+                            Term = "Happy"
+                        },
+                        new
+                        {
+                            ConceptId = 131,
+                            LanguageCode = "tr",
+                            Term = "Mutlu"
+                        },
+                        new
+                        {
+                            ConceptId = 132,
+                            LanguageCode = "en",
+                            ExampleSentence = "He felt sad after the news.",
+                            Term = "Sad"
+                        },
+                        new
+                        {
+                            ConceptId = 132,
+                            LanguageCode = "tr",
+                            Term = "Üzgün"
+                        },
+                        new
+                        {
+                            ConceptId = 133,
+                            LanguageCode = "en",
+                            ExampleSentence = "Do not answer while you are angry.",
+                            Term = "Angry"
+                        },
+                        new
+                        {
+                            ConceptId = 133,
+                            LanguageCode = "tr",
+                            Term = "Kızgın"
+                        },
+                        new
+                        {
+                            ConceptId = 134,
+                            LanguageCode = "en",
+                            ExampleSentence = "I am too tired to study tonight.",
+                            Term = "Tired"
+                        },
+                        new
+                        {
+                            ConceptId = 134,
+                            LanguageCode = "tr",
+                            Term = "Yorgun"
+                        },
+                        new
+                        {
+                            ConceptId = 135,
+                            LanguageCode = "en",
+                            ExampleSentence = "The child was afraid of the dark.",
+                            Term = "Afraid"
+                        },
+                        new
+                        {
+                            ConceptId = 135,
+                            LanguageCode = "tr",
+                            Term = "Korkmuş"
+                        },
+                        new
+                        {
+                            ConceptId = 136,
+                            LanguageCode = "en",
+                            ExampleSentence = "We were surprised by the question.",
+                            Term = "Surprised"
+                        },
+                        new
+                        {
+                            ConceptId = 136,
+                            LanguageCode = "tr",
+                            Term = "Şaşkın"
+                        },
+                        new
+                        {
+                            ConceptId = 137,
+                            LanguageCode = "en",
+                            ExampleSentence = "They are excited about the trip.",
+                            Term = "Excited"
+                        },
+                        new
+                        {
+                            ConceptId = 137,
+                            LanguageCode = "tr",
+                            Term = "Heyecanlı"
+                        },
+                        new
+                        {
+                            ConceptId = 138,
+                            LanguageCode = "en",
+                            ExampleSentence = "He got bored during the lecture.",
+                            Term = "Bored"
+                        },
+                        new
+                        {
+                            ConceptId = 138,
+                            LanguageCode = "tr",
+                            Term = "Sıkılmış"
+                        },
+                        new
+                        {
+                            ConceptId = 139,
+                            LanguageCode = "en",
+                            ExampleSentence = "Her parents are proud of her.",
+                            Term = "Proud"
+                        },
+                        new
+                        {
+                            ConceptId = 139,
+                            LanguageCode = "tr",
+                            Term = "Gururlu"
+                        },
+                        new
+                        {
+                            ConceptId = 140,
+                            LanguageCode = "en",
+                            ExampleSentence = "Try to stay calm and breathe.",
+                            Term = "Calm"
+                        },
+                        new
+                        {
+                            ConceptId = 140,
+                            LanguageCode = "tr",
+                            Term = "Sakin"
+                        },
+                        new
+                        {
+                            ConceptId = 141,
+                            LanguageCode = "en",
+                            ExampleSentence = "I am worried about the exam.",
+                            Term = "Worried"
+                        },
+                        new
+                        {
+                            ConceptId = 141,
+                            LanguageCode = "tr",
+                            Term = "Endişeli"
+                        },
+                        new
+                        {
+                            ConceptId = 142,
+                            LanguageCode = "en",
+                            ExampleSentence = "He felt lonely in the new city.",
+                            Term = "Lonely"
+                        },
+                        new
+                        {
+                            ConceptId = 142,
+                            LanguageCode = "tr",
+                            Term = "Yalnız"
+                        },
+                        new
+                        {
+                            ConceptId = 143,
+                            LanguageCode = "en",
+                            ExampleSentence = "The price includes delivery.",
+                            Term = "Price"
+                        },
+                        new
+                        {
+                            ConceptId = 143,
+                            LanguageCode = "tr",
+                            Term = "Fiyat"
+                        },
+                        new
+                        {
+                            ConceptId = 144,
+                            LanguageCode = "en",
+                            ExampleSentence = "Students get a small discount.",
+                            Term = "Discount"
+                        },
+                        new
+                        {
+                            ConceptId = 144,
+                            LanguageCode = "tr",
+                            Term = "İndirim"
+                        },
+                        new
+                        {
+                            ConceptId = 145,
+                            LanguageCode = "en",
+                            ExampleSentence = "Keep the receipt for the return.",
+                            Term = "Receipt"
+                        },
+                        new
+                        {
+                            ConceptId = 145,
+                            LanguageCode = "tr",
+                            Term = "Fiş"
+                        },
+                        new
+                        {
+                            ConceptId = 146,
+                            LanguageCode = "en",
+                            ExampleSentence = "I would rather pay in cash.",
+                            Term = "Cash"
+                        },
+                        new
+                        {
+                            ConceptId = 146,
+                            LanguageCode = "tr",
+                            Term = "Nakit"
+                        },
+                        new
+                        {
+                            ConceptId = 147,
+                            LanguageCode = "en",
+                            ExampleSentence = "Do you have this in a larger size?",
+                            Term = "Size"
+                        },
+                        new
+                        {
+                            ConceptId = 147,
+                            LanguageCode = "tr",
+                            Term = "Beden"
+                        },
+                        new
+                        {
+                            ConceptId = 148,
+                            LanguageCode = "en",
+                            ExampleSentence = "The shop closes at seven.",
+                            Term = "Shop"
+                        },
+                        new
+                        {
+                            ConceptId = 148,
+                            LanguageCode = "tr",
+                            Term = "Dükkân"
+                        },
+                        new
+                        {
+                            ConceptId = 149,
+                            LanguageCode = "en",
+                            ExampleSentence = "The customer asked for a refund.",
+                            Term = "Customer"
+                        },
+                        new
+                        {
+                            ConceptId = 149,
+                            LanguageCode = "tr",
+                            Term = "Müşteri"
+                        },
+                        new
+                        {
+                            ConceptId = 150,
+                            LanguageCode = "en",
+                            ExampleSentence = "That jacket is too expensive.",
+                            Term = "Expensive"
+                        },
+                        new
+                        {
+                            ConceptId = 150,
+                            LanguageCode = "tr",
+                            Term = "Pahalı"
+                        },
+                        new
+                        {
+                            ConceptId = 151,
+                            LanguageCode = "en",
+                            ExampleSentence = "The market is cheaper than the mall.",
+                            Term = "Cheap"
+                        },
+                        new
+                        {
+                            ConceptId = 151,
+                            LanguageCode = "tr",
+                            Term = "Ucuz"
+                        },
+                        new
+                        {
+                            ConceptId = 152,
+                            LanguageCode = "en",
+                            ExampleSentence = "They agreed to a full refund.",
+                            Term = "Refund"
+                        },
+                        new
+                        {
+                            ConceptId = 152,
+                            LanguageCode = "tr",
+                            Term = "İade"
+                        },
+                        new
+                        {
+                            ConceptId = 153,
+                            LanguageCode = "en",
+                            ExampleSentence = "There was a long queue at the till.",
+                            Term = "Queue"
+                        },
+                        new
+                        {
+                            ConceptId = 153,
+                            LanguageCode = "tr",
+                            Term = "Kuyruk"
+                        },
+                        new
+                        {
+                            ConceptId = 154,
+                            LanguageCode = "en",
+                            ExampleSentence = "Delivery takes three working days.",
+                            Term = "Delivery"
+                        },
+                        new
+                        {
+                            ConceptId = 154,
+                            LanguageCode = "tr",
+                            Term = "Teslimat"
+                        },
+                        new
+                        {
+                            ConceptId = 155,
+                            LanguageCode = "en",
+                            ExampleSentence = "My computer restarted by itself.",
+                            Term = "Computer"
+                        },
+                        new
+                        {
+                            ConceptId = 155,
+                            LanguageCode = "tr",
+                            Term = "Bilgisayar"
+                        },
+                        new
+                        {
+                            ConceptId = 156,
+                            LanguageCode = "en",
+                            ExampleSentence = "The screen is too bright at night.",
+                            Term = "Screen"
+                        },
+                        new
+                        {
+                            ConceptId = 156,
+                            LanguageCode = "tr",
+                            Term = "Ekran"
+                        },
+                        new
+                        {
+                            ConceptId = 157,
+                            LanguageCode = "en",
+                            ExampleSentence = "This keyboard is very quiet.",
+                            Term = "Keyboard"
+                        },
+                        new
+                        {
+                            ConceptId = 157,
+                            LanguageCode = "tr",
+                            Term = "Klavye"
+                        },
+                        new
+                        {
+                            ConceptId = 158,
+                            LanguageCode = "en",
+                            ExampleSentence = "Never share your password.",
+                            Term = "Password"
+                        },
+                        new
+                        {
+                            ConceptId = 158,
+                            LanguageCode = "tr",
+                            Term = "Parola"
+                        },
+                        new
+                        {
+                            ConceptId = 159,
+                            LanguageCode = "en",
+                            ExampleSentence = "Save the file before you close it.",
+                            Term = "File"
+                        },
+                        new
+                        {
+                            ConceptId = 159,
+                            LanguageCode = "tr",
+                            Term = "Dosya"
+                        },
+                        new
+                        {
+                            ConceptId = 160,
+                            LanguageCode = "en",
+                            ExampleSentence = "I sent you a message this morning.",
+                            Term = "Message"
+                        },
+                        new
+                        {
+                            ConceptId = 160,
+                            LanguageCode = "tr",
+                            Term = "Mesaj"
+                        },
+                        new
+                        {
+                            ConceptId = 161,
+                            LanguageCode = "en",
+                            ExampleSentence = "The battery lasts about a day.",
+                            Term = "Battery"
+                        },
+                        new
+                        {
+                            ConceptId = 161,
+                            LanguageCode = "tr",
+                            Term = "Pil"
+                        },
+                        new
+                        {
+                            ConceptId = 162,
+                            LanguageCode = "en",
+                            ExampleSentence = "The software needs an update.",
+                            Term = "Software"
+                        },
+                        new
+                        {
+                            ConceptId = 162,
+                            LanguageCode = "tr",
+                            Term = "Yazılım"
+                        },
+                        new
+                        {
+                            ConceptId = 163,
+                            LanguageCode = "en",
+                            ExampleSentence = "The network is down again.",
+                            Term = "Network"
+                        },
+                        new
+                        {
+                            ConceptId = 163,
+                            LanguageCode = "tr",
+                            Term = "Ağ"
+                        },
+                        new
+                        {
+                            ConceptId = 164,
+                            LanguageCode = "en",
+                            ExampleSentence = "Download the file and open it.",
+                            Term = "Download"
+                        },
+                        new
+                        {
+                            ConceptId = 164,
+                            LanguageCode = "tr",
+                            Term = "İndirmek"
+                        },
+                        new
+                        {
+                            ConceptId = 165,
+                            LanguageCode = "en",
+                            ExampleSentence = "The update fixed the problem.",
+                            Term = "Update"
+                        },
+                        new
+                        {
+                            ConceptId = 165,
+                            LanguageCode = "tr",
+                            Term = "Güncelleme"
+                        },
+                        new
+                        {
+                            ConceptId = 166,
+                            LanguageCode = "en",
+                            ExampleSentence = "You can use two devices at once.",
+                            Term = "Device"
+                        },
+                        new
+                        {
+                            ConceptId = 166,
+                            LanguageCode = "tr",
+                            Term = "Cihaz"
+                        },
+                        new
+                        {
+                            ConceptId = 167,
+                            LanguageCode = "en",
+                            ExampleSentence = "An old tree stands by the gate.",
+                            Term = "Tree"
+                        },
+                        new
+                        {
+                            ConceptId = 167,
+                            LanguageCode = "tr",
+                            Term = "Ağaç"
+                        },
+                        new
+                        {
+                            ConceptId = 168,
+                            LanguageCode = "en",
+                            ExampleSentence = "She picked a flower for her mother.",
+                            Term = "Flower"
+                        },
+                        new
+                        {
+                            ConceptId = 168,
+                            LanguageCode = "tr",
+                            Term = "Çiçek"
+                        },
+                        new
+                        {
+                            ConceptId = 169,
+                            LanguageCode = "en",
+                            ExampleSentence = "The river runs through the town.",
+                            Term = "River"
+                        },
+                        new
+                        {
+                            ConceptId = 169,
+                            LanguageCode = "tr",
+                            Term = "Nehir"
+                        },
+                        new
+                        {
+                            ConceptId = 170,
+                            LanguageCode = "en",
+                            ExampleSentence = "We climbed the mountain in summer.",
+                            Term = "Mountain"
+                        },
+                        new
+                        {
+                            ConceptId = 170,
+                            LanguageCode = "tr",
+                            Term = "Dağ"
+                        },
+                        new
+                        {
+                            ConceptId = 171,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sea was calm that morning.",
+                            Term = "Sea"
+                        },
+                        new
+                        {
+                            ConceptId = 171,
+                            LanguageCode = "tr",
+                            Term = "Deniz"
+                        },
+                        new
+                        {
+                            ConceptId = 172,
+                            LanguageCode = "en",
+                            ExampleSentence = "The forest is quiet after the rain.",
+                            Term = "Forest"
+                        },
+                        new
+                        {
+                            ConceptId = 172,
+                            LanguageCode = "tr",
+                            Term = "Orman"
+                        },
+                        new
+                        {
+                            ConceptId = 173,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sky turned orange at sunset.",
+                            Term = "Sky"
+                        },
+                        new
+                        {
+                            ConceptId = 173,
+                            LanguageCode = "tr",
+                            Term = "Gökyüzü"
+                        },
+                        new
+                        {
+                            ConceptId = 174,
+                            LanguageCode = "en",
+                            ExampleSentence = "He threw a stone into the water.",
+                            Term = "Stone"
+                        },
+                        new
+                        {
+                            ConceptId = 174,
+                            LanguageCode = "tr",
+                            Term = "Taş"
+                        },
+                        new
+                        {
+                            ConceptId = 175,
+                            LanguageCode = "en",
+                            ExampleSentence = "We swam in the lake all afternoon.",
+                            Term = "Lake"
+                        },
+                        new
+                        {
+                            ConceptId = 175,
+                            LanguageCode = "tr",
+                            Term = "Göl"
+                        },
+                        new
+                        {
+                            ConceptId = 176,
+                            LanguageCode = "en",
+                            ExampleSentence = "The island is an hour away by boat.",
+                            Term = "Island"
+                        },
+                        new
+                        {
+                            ConceptId = 176,
+                            LanguageCode = "tr",
+                            Term = "Ada"
+                        },
+                        new
+                        {
+                            ConceptId = 177,
+                            LanguageCode = "en",
+                            ExampleSentence = "The beach was empty in October.",
+                            Term = "Beach"
+                        },
+                        new
+                        {
+                            ConceptId = 177,
+                            LanguageCode = "tr",
+                            Term = "Plaj"
+                        },
+                        new
+                        {
+                            ConceptId = 178,
+                            LanguageCode = "en",
+                            ExampleSentence = "A narrow road crosses the valley.",
+                            Term = "Valley"
+                        },
+                        new
+                        {
+                            ConceptId = 178,
+                            LanguageCode = "tr",
+                            Term = "Vadi"
+                        },
+                        new
+                        {
+                            ConceptId = 179,
+                            LanguageCode = "en",
+                            ExampleSentence = "Our team plays on Saturday.",
+                            Term = "Team"
+                        },
+                        new
+                        {
+                            ConceptId = 179,
+                            LanguageCode = "tr",
+                            Term = "Takım"
+                        },
+                        new
+                        {
+                            ConceptId = 180,
+                            LanguageCode = "en",
+                            ExampleSentence = "That player scored twice.",
+                            Term = "Player"
+                        },
+                        new
+                        {
+                            ConceptId = 180,
+                            LanguageCode = "tr",
+                            Term = "Oyuncu"
+                        },
+                        new
+                        {
+                            ConceptId = 181,
+                            LanguageCode = "en",
+                            ExampleSentence = "The match ended in a draw.",
+                            Term = "Match"
+                        },
+                        new
+                        {
+                            ConceptId = 181,
+                            LanguageCode = "tr",
+                            Term = "Maç"
+                        },
+                        new
+                        {
+                            ConceptId = 182,
+                            LanguageCode = "en",
+                            ExampleSentence = "He scored a goal in the last minute.",
+                            Term = "Goal"
+                        },
+                        new
+                        {
+                            ConceptId = 182,
+                            LanguageCode = "tr",
+                            Term = "Gol"
+                        },
+                        new
+                        {
+                            ConceptId = 183,
+                            LanguageCode = "en",
+                            ExampleSentence = "The coach changed the whole plan.",
+                            Term = "Coach"
+                        },
+                        new
+                        {
+                            ConceptId = 183,
+                            LanguageCode = "tr",
+                            Term = "Antrenör"
+                        },
+                        new
+                        {
+                            ConceptId = 184,
+                            LanguageCode = "en",
+                            ExampleSentence = "Training starts at six in the morning.",
+                            Term = "Training"
+                        },
+                        new
+                        {
+                            ConceptId = 184,
+                            LanguageCode = "tr",
+                            Term = "Antrenman"
+                        },
+                        new
+                        {
+                            ConceptId = 185,
+                            LanguageCode = "en",
+                            ExampleSentence = "What was the final score?",
+                            Term = "Score"
+                        },
+                        new
+                        {
+                            ConceptId = 185,
+                            LanguageCode = "tr",
+                            Term = "Skor"
+                        },
+                        new
+                        {
+                            ConceptId = 186,
+                            LanguageCode = "en",
+                            ExampleSentence = "The stadium was completely full.",
+                            Term = "Stadium"
+                        },
+                        new
+                        {
+                            ConceptId = 186,
+                            LanguageCode = "tr",
+                            Term = "Stadyum"
+                        },
+                        new
+                        {
+                            ConceptId = 187,
+                            LanguageCode = "en",
+                            ExampleSentence = "The referee stopped the game.",
+                            Term = "Referee"
+                        },
+                        new
+                        {
+                            ConceptId = 187,
+                            LanguageCode = "tr",
+                            Term = "Hakem"
+                        },
+                        new
+                        {
+                            ConceptId = 188,
+                            LanguageCode = "en",
+                            ExampleSentence = "It was an easy victory.",
+                            Term = "Victory"
+                        },
+                        new
+                        {
+                            ConceptId = 188,
+                            LanguageCode = "tr",
+                            Term = "Zafer"
+                        },
+                        new
+                        {
+                            ConceptId = 189,
+                            LanguageCode = "en",
+                            ExampleSentence = "The defeat surprised everyone.",
+                            Term = "Defeat"
+                        },
+                        new
+                        {
+                            ConceptId = 189,
+                            LanguageCode = "tr",
+                            Term = "Yenilgi"
+                        },
+                        new
+                        {
+                            ConceptId = 190,
+                            LanguageCode = "en",
+                            ExampleSentence = "An injury kept him out for a month.",
+                            Term = "Injury"
+                        },
+                        new
+                        {
+                            ConceptId = 190,
+                            LanguageCode = "tr",
+                            Term = "Sakatlık"
+                        },
+                        new
+                        {
+                            ConceptId = 191,
+                            LanguageCode = "en",
+                            ExampleSentence = "That song was written in the sixties.",
+                            Term = "Song"
+                        },
+                        new
+                        {
+                            ConceptId = 191,
+                            LanguageCode = "tr",
+                            Term = "Şarkı"
+                        },
+                        new
+                        {
+                            ConceptId = 192,
+                            LanguageCode = "en",
+                            ExampleSentence = "The singer forgot the second verse.",
+                            Term = "Singer"
+                        },
+                        new
+                        {
+                            ConceptId = 192,
+                            LanguageCode = "tr",
+                            Term = "Şarkıcı"
+                        },
+                        new
+                        {
+                            ConceptId = 193,
+                            LanguageCode = "en",
+                            ExampleSentence = "He plays the guitar every evening.",
+                            Term = "Guitar"
+                        },
+                        new
+                        {
+                            ConceptId = 193,
+                            LanguageCode = "tr",
+                            Term = "Gitar"
+                        },
+                        new
+                        {
+                            ConceptId = 194,
+                            LanguageCode = "en",
+                            ExampleSentence = "The concert sold out in an hour.",
+                            Term = "Concert"
+                        },
+                        new
+                        {
+                            ConceptId = 194,
+                            LanguageCode = "tr",
+                            Term = "Konser"
+                        },
+                        new
+                        {
+                            ConceptId = 195,
+                            LanguageCode = "en",
+                            ExampleSentence = "The painting hangs in the hall.",
+                            Term = "Painting"
+                        },
+                        new
+                        {
+                            ConceptId = 195,
+                            LanguageCode = "tr",
+                            Term = "Tablo"
+                        },
+                        new
+                        {
+                            ConceptId = 196,
+                            LanguageCode = "en",
+                            ExampleSentence = "The artist works with old photographs.",
+                            Term = "Artist"
+                        },
+                        new
+                        {
+                            ConceptId = 196,
+                            LanguageCode = "tr",
+                            Term = "Sanatçı"
+                        },
+                        new
+                        {
+                            ConceptId = 197,
+                            LanguageCode = "en",
+                            ExampleSentence = "The museum is free on Mondays.",
+                            Term = "Museum"
+                        },
+                        new
+                        {
+                            ConceptId = 197,
+                            LanguageCode = "tr",
+                            Term = "Müze"
+                        },
+                        new
+                        {
+                            ConceptId = 198,
+                            LanguageCode = "en",
+                            ExampleSentence = "She walked onto the stage slowly.",
+                            Term = "Stage"
+                        },
+                        new
+                        {
+                            ConceptId = 198,
+                            LanguageCode = "tr",
+                            Term = "Sahne"
+                        },
+                        new
+                        {
+                            ConceptId = 199,
+                            LanguageCode = "en",
+                            ExampleSentence = "The rhythm changes in the chorus.",
+                            Term = "Rhythm"
+                        },
+                        new
+                        {
+                            ConceptId = 199,
+                            LanguageCode = "tr",
+                            Term = "Ritim"
+                        },
+                        new
+                        {
+                            ConceptId = 200,
+                            LanguageCode = "en",
+                            ExampleSentence = "The audience stood up and clapped.",
+                            Term = "Audience"
+                        },
+                        new
+                        {
+                            ConceptId = 200,
+                            LanguageCode = "tr",
+                            Term = "Seyirci"
+                        },
+                        new
+                        {
+                            ConceptId = 201,
+                            LanguageCode = "en",
+                            ExampleSentence = "The exhibition closes next week.",
+                            Term = "Exhibition"
+                        },
+                        new
+                        {
+                            ConceptId = 201,
+                            LanguageCode = "tr",
+                            Term = "Sergi"
+                        },
+                        new
+                        {
+                            ConceptId = 202,
+                            LanguageCode = "en",
+                            ExampleSentence = "A stone sculpture stands in the square.",
+                            Term = "Sculpture"
+                        },
+                        new
+                        {
+                            ConceptId = 202,
+                            LanguageCode = "tr",
+                            Term = "Heykel"
+                        },
+                        new
+                        {
+                            ConceptId = 203,
+                            LanguageCode = "en",
+                            ExampleSentence = "This recipe takes twenty minutes.",
+                            Term = "Recipe"
+                        },
+                        new
+                        {
+                            ConceptId = 203,
+                            LanguageCode = "tr",
+                            Term = "Tarif"
+                        },
+                        new
+                        {
+                            ConceptId = 204,
+                            LanguageCode = "en",
+                            ExampleSentence = "Use a sharp knife for the onions.",
+                            Term = "Knife"
+                        },
+                        new
+                        {
+                            ConceptId = 204,
+                            LanguageCode = "tr",
+                            Term = "Bıçak"
+                        },
+                        new
+                        {
+                            ConceptId = 205,
+                            LanguageCode = "en",
+                            ExampleSentence = "Put the bread on a clean plate.",
+                            Term = "Plate"
+                        },
+                        new
+                        {
+                            ConceptId = 205,
+                            LanguageCode = "tr",
+                            Term = "Tabak"
+                        },
+                        new
+                        {
+                            ConceptId = 206,
+                            LanguageCode = "en",
+                            ExampleSentence = "Add two spoons of sugar.",
+                            Term = "Spoon"
+                        },
+                        new
+                        {
+                            ConceptId = 206,
+                            LanguageCode = "tr",
+                            Term = "Kaşık"
+                        },
+                        new
+                        {
+                            ConceptId = 207,
+                            LanguageCode = "en",
+                            ExampleSentence = "The fork fell under the table.",
+                            Term = "Fork"
+                        },
+                        new
+                        {
+                            ConceptId = 207,
+                            LanguageCode = "tr",
+                            Term = "Çatal"
+                        },
+                        new
+                        {
+                            ConceptId = 208,
+                            LanguageCode = "en",
+                            ExampleSentence = "Heat the oven before you start.",
+                            Term = "Oven"
+                        },
+                        new
+                        {
+                            ConceptId = 208,
+                            LanguageCode = "tr",
+                            Term = "Fırın"
+                        },
+                        new
+                        {
+                            ConceptId = 209,
+                            LanguageCode = "en",
+                            ExampleSentence = "Boil the water for five minutes.",
+                            Term = "Boil"
+                        },
+                        new
+                        {
+                            ConceptId = 209,
+                            LanguageCode = "tr",
+                            Term = "Kaynatmak"
+                        },
+                        new
+                        {
+                            ConceptId = 210,
+                            LanguageCode = "en",
+                            ExampleSentence = "Fry the eggs in a little oil.",
+                            Term = "Fry"
+                        },
+                        new
+                        {
+                            ConceptId = 210,
+                            LanguageCode = "tr",
+                            Term = "Kızartmak"
+                        },
+                        new
+                        {
+                            ConceptId = 211,
+                            LanguageCode = "en",
+                            ExampleSentence = "The soup has a strong taste.",
+                            Term = "Taste"
+                        },
+                        new
+                        {
+                            ConceptId = 211,
+                            LanguageCode = "tr",
+                            Term = "Tat"
+                        },
+                        new
+                        {
+                            ConceptId = 212,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bread is fresh from this morning.",
+                            Term = "Fresh"
+                        },
+                        new
+                        {
+                            ConceptId = 212,
+                            LanguageCode = "tr",
+                            Term = "Taze"
+                        },
+                        new
+                        {
+                            ConceptId = 213,
+                            LanguageCode = "en",
+                            ExampleSentence = "Everything on the table was delicious.",
+                            Term = "Delicious"
+                        },
+                        new
+                        {
+                            ConceptId = 213,
+                            LanguageCode = "tr",
+                            Term = "Lezzetli"
+                        },
+                        new
+                        {
+                            ConceptId = 214,
+                            LanguageCode = "en",
+                            ExampleSentence = "One ingredient is missing.",
+                            Term = "Ingredient"
+                        },
+                        new
+                        {
+                            ConceptId = 214,
+                            LanguageCode = "tr",
+                            Term = "Malzeme"
+                        },
+                        new
+                        {
+                            ConceptId = 215,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bank opens at nine.",
+                            Term = "Bank"
+                        },
+                        new
+                        {
+                            ConceptId = 215,
+                            LanguageCode = "tr",
+                            Term = "Banka"
+                        },
+                        new
+                        {
+                            ConceptId = 216,
+                            LanguageCode = "en",
+                            ExampleSentence = "I opened a second account.",
+                            Term = "Account"
+                        },
+                        new
+                        {
+                            ConceptId = 216,
+                            LanguageCode = "tr",
+                            Term = "Hesap"
+                        },
+                        new
+                        {
+                            ConceptId = 217,
+                            LanguageCode = "en",
+                            ExampleSentence = "The salary arrives on the first.",
+                            Term = "Salary"
+                        },
+                        new
+                        {
+                            ConceptId = 217,
+                            LanguageCode = "tr",
+                            Term = "Maaş"
+                        },
+                        new
+                        {
+                            ConceptId = 218,
+                            LanguageCode = "en",
+                            ExampleSentence = "They took a loan for the house.",
+                            Term = "Loan"
+                        },
+                        new
+                        {
+                            ConceptId = 218,
+                            LanguageCode = "tr",
+                            Term = "Kredi"
+                        },
+                        new
+                        {
+                            ConceptId = 219,
+                            LanguageCode = "en",
+                            ExampleSentence = "Send the invoice by email.",
+                            Term = "Invoice"
+                        },
+                        new
+                        {
+                            ConceptId = 219,
+                            LanguageCode = "tr",
+                            Term = "Fatura"
+                        },
+                        new
+                        {
+                            ConceptId = 220,
+                            LanguageCode = "en",
+                            ExampleSentence = "The payment did not go through.",
+                            Term = "Payment"
+                        },
+                        new
+                        {
+                            ConceptId = 220,
+                            LanguageCode = "tr",
+                            Term = "Ödeme"
+                        },
+                        new
+                        {
+                            ConceptId = 221,
+                            LanguageCode = "en",
+                            ExampleSentence = "She keeps her savings in the bank.",
+                            Term = "Savings"
+                        },
+                        new
+                        {
+                            ConceptId = 221,
+                            LanguageCode = "tr",
+                            Term = "Birikim"
+                        },
+                        new
+                        {
+                            ConceptId = 222,
+                            LanguageCode = "en",
+                            ExampleSentence = "He paid off the last of his debt.",
+                            Term = "Debt"
+                        },
+                        new
+                        {
+                            ConceptId = 222,
+                            LanguageCode = "tr",
+                            Term = "Borç"
+                        },
+                        new
+                        {
+                            ConceptId = 223,
+                            LanguageCode = "en",
+                            ExampleSentence = "The trip is outside our budget.",
+                            Term = "Budget"
+                        },
+                        new
+                        {
+                            ConceptId = 223,
+                            LanguageCode = "tr",
+                            Term = "Bütçe"
+                        },
+                        new
+                        {
+                            ConceptId = 224,
+                            LanguageCode = "en",
+                            ExampleSentence = "Which currency do they use there?",
+                            Term = "Currency"
+                        },
+                        new
+                        {
+                            ConceptId = 224,
+                            LanguageCode = "tr",
+                            Term = "Para birimi"
+                        },
+                        new
+                        {
+                            ConceptId = 225,
+                            LanguageCode = "en",
+                            ExampleSentence = "The tax is included in the price.",
+                            Term = "Tax"
+                        },
+                        new
+                        {
+                            ConceptId = 225,
+                            LanguageCode = "tr",
+                            Term = "Vergi"
+                        },
+                        new
+                        {
+                            ConceptId = 226,
+                            LanguageCode = "en",
+                            ExampleSentence = "The transfer takes one working day.",
+                            Term = "Transfer"
+                        },
+                        new
+                        {
+                            ConceptId = 226,
+                            LanguageCode = "tr",
+                            Term = "Havale"
+                        },
+                        new
+                        {
+                            ConceptId = 227,
+                            LanguageCode = "en",
+                            ExampleSentence = "A letter arrived from the school.",
+                            Term = "Letter"
+                        },
+                        new
+                        {
+                            ConceptId = 227,
+                            LanguageCode = "tr",
+                            Term = "Mektup"
+                        },
+                        new
+                        {
+                            ConceptId = 228,
+                            LanguageCode = "en",
+                            ExampleSentence = "We had a long conversation.",
+                            Term = "Conversation"
+                        },
+                        new
+                        {
+                            ConceptId = 228,
+                            LanguageCode = "tr",
+                            Term = "Sohbet"
+                        },
+                        new
+                        {
+                            ConceptId = 229,
+                            LanguageCode = "en",
+                            ExampleSentence = "Her advice saved me a lot of time.",
+                            Term = "Advice"
+                        },
+                        new
+                        {
+                            ConceptId = 229,
+                            LanguageCode = "tr",
+                            Term = "Tavsiye"
+                        },
+                        new
+                        {
+                            ConceptId = 230,
+                            LanguageCode = "en",
+                            ExampleSentence = "The news spread very quickly.",
+                            Term = "News"
+                        },
+                        new
+                        {
+                            ConceptId = 230,
+                            LanguageCode = "tr",
+                            Term = "Haber"
+                        },
+                        new
+                        {
+                            ConceptId = 231,
+                            LanguageCode = "en",
+                            ExampleSentence = "He told the same story twice.",
+                            Term = "Story"
+                        },
+                        new
+                        {
+                            ConceptId = 231,
+                            LanguageCode = "tr",
+                            Term = "Hikâye"
+                        },
+                        new
+                        {
+                            ConceptId = 232,
+                            LanguageCode = "en",
+                            ExampleSentence = "Everyone gave a different opinion.",
+                            Term = "Opinion"
+                        },
+                        new
+                        {
+                            ConceptId = 232,
+                            LanguageCode = "tr",
+                            Term = "Görüş"
+                        },
+                        new
+                        {
+                            ConceptId = 233,
+                            LanguageCode = "en",
+                            ExampleSentence = "The translation is not quite right.",
+                            Term = "Translation"
+                        },
+                        new
+                        {
+                            ConceptId = 233,
+                            LanguageCode = "tr",
+                            Term = "Çeviri"
+                        },
+                        new
+                        {
+                            ConceptId = 234,
+                            LanguageCode = "en",
+                            ExampleSentence = "His speech lasted ten minutes.",
+                            Term = "Speech"
+                        },
+                        new
+                        {
+                            ConceptId = 234,
+                            LanguageCode = "tr",
+                            Term = "Konuşma"
+                        },
+                        new
+                        {
+                            ConceptId = 235,
+                            LanguageCode = "en",
+                            ExampleSentence = "Can you explain that again?",
+                            Term = "Explain"
+                        },
+                        new
+                        {
+                            ConceptId = 235,
+                            LanguageCode = "tr",
+                            Term = "Açıklamak"
+                        },
+                        new
+                        {
+                            ConceptId = 236,
+                            LanguageCode = "en",
+                            ExampleSentence = "Please repeat the last sentence.",
+                            Term = "Repeat"
+                        },
+                        new
+                        {
+                            ConceptId = 236,
+                            LanguageCode = "tr",
+                            Term = "Tekrarlamak"
+                        },
+                        new
+                        {
+                            ConceptId = 237,
+                            LanguageCode = "en",
+                            ExampleSentence = "I agree with most of your points.",
+                            Term = "Agree"
+                        },
+                        new
+                        {
+                            ConceptId = 237,
+                            LanguageCode = "tr",
+                            Term = "Katılmak"
+                        },
+                        new
+                        {
+                            ConceptId = 238,
+                            LanguageCode = "en",
+                            ExampleSentence = "It is fine to disagree politely.",
+                            Term = "Disagree"
+                        },
+                        new
+                        {
+                            ConceptId = 238,
+                            LanguageCode = "tr",
+                            Term = "Karşı çıkmak"
+                        },
+                        new
+                        {
+                            ConceptId = 239,
+                            LanguageCode = "en",
+                            ExampleSentence = "The dog waited by the door.",
+                            Term = "Dog"
+                        },
+                        new
+                        {
+                            ConceptId = 239,
+                            LanguageCode = "tr",
+                            Term = "Köpek"
+                        },
+                        new
+                        {
+                            ConceptId = 240,
+                            LanguageCode = "en",
+                            ExampleSentence = "Their cat sleeps all afternoon.",
+                            Term = "Cat"
+                        },
+                        new
+                        {
+                            ConceptId = 240,
+                            LanguageCode = "tr",
+                            Term = "Kedi"
+                        },
+                        new
+                        {
+                            ConceptId = 241,
+                            LanguageCode = "en",
+                            ExampleSentence = "A bird built its nest in the tree.",
+                            Term = "Bird"
+                        },
+                        new
+                        {
+                            ConceptId = 241,
+                            LanguageCode = "tr",
+                            Term = "Kuş"
+                        },
+                        new
+                        {
+                            ConceptId = 242,
+                            LanguageCode = "en",
+                            ExampleSentence = "We caught three fish in the lake.",
+                            Term = "Fish"
+                        },
+                        new
+                        {
+                            ConceptId = 242,
+                            LanguageCode = "tr",
+                            Term = "Balık"
+                        },
+                        new
+                        {
+                            ConceptId = 243,
+                            LanguageCode = "en",
+                            ExampleSentence = "The horse ran across the field.",
+                            Term = "Horse"
+                        },
+                        new
+                        {
+                            ConceptId = 243,
+                            LanguageCode = "tr",
+                            Term = "At"
+                        },
+                        new
+                        {
+                            ConceptId = 244,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sheep stayed close together.",
+                            Term = "Sheep"
+                        },
+                        new
+                        {
+                            ConceptId = 244,
+                            LanguageCode = "tr",
+                            Term = "Koyun"
+                        },
+                        new
+                        {
+                            ConceptId = 245,
+                            LanguageCode = "en",
+                            ExampleSentence = "The cow is grazing near the fence.",
+                            Term = "Cow"
+                        },
+                        new
+                        {
+                            ConceptId = 245,
+                            LanguageCode = "tr",
+                            Term = "İnek"
+                        },
+                        new
+                        {
+                            ConceptId = 246,
+                            LanguageCode = "en",
+                            ExampleSentence = "The chicken laid an egg this morning.",
+                            Term = "Chicken"
+                        },
+                        new
+                        {
+                            ConceptId = 246,
+                            LanguageCode = "tr",
+                            Term = "Tavuk"
+                        },
+                        new
+                        {
+                            ConceptId = 247,
+                            LanguageCode = "en",
+                            ExampleSentence = "A rabbit disappeared into the bushes.",
+                            Term = "Rabbit"
+                        },
+                        new
+                        {
+                            ConceptId = 247,
+                            LanguageCode = "tr",
+                            Term = "Tavşan"
+                        },
+                        new
+                        {
+                            ConceptId = 248,
+                            LanguageCode = "en",
+                            ExampleSentence = "The bear searched for food by the river.",
+                            Term = "Bear"
+                        },
+                        new
+                        {
+                            ConceptId = 248,
+                            LanguageCode = "tr",
+                            Term = "Ayı"
+                        },
+                        new
+                        {
+                            ConceptId = 249,
+                            LanguageCode = "en",
+                            ExampleSentence = "A wolf howled somewhere in the forest.",
+                            Term = "Wolf"
+                        },
+                        new
+                        {
+                            ConceptId = 249,
+                            LanguageCode = "tr",
+                            Term = "Kurt"
+                        },
+                        new
+                        {
+                            ConceptId = 250,
+                            LanguageCode = "en",
+                            ExampleSentence = "The lion rested under a tree.",
+                            Term = "Lion"
+                        },
+                        new
+                        {
+                            ConceptId = 250,
+                            LanguageCode = "tr",
+                            Term = "Aslan"
+                        },
+                        new
+                        {
+                            ConceptId = 251,
+                            LanguageCode = "en",
+                            ExampleSentence = "Science explains how the world works.",
+                            Term = "Science"
+                        },
+                        new
+                        {
+                            ConceptId = 251,
+                            LanguageCode = "tr",
+                            Term = "Bilim"
+                        },
+                        new
+                        {
+                            ConceptId = 252,
+                            LanguageCode = "en",
+                            ExampleSentence = "Her research took almost three years.",
+                            Term = "Research"
+                        },
+                        new
+                        {
+                            ConceptId = 252,
+                            LanguageCode = "tr",
+                            Term = "Araştırma"
+                        },
+                        new
+                        {
+                            ConceptId = 253,
+                            LanguageCode = "en",
+                            ExampleSentence = "The experiment gave a surprising result.",
+                            Term = "Experiment"
+                        },
+                        new
+                        {
+                            ConceptId = 253,
+                            LanguageCode = "tr",
+                            Term = "Deney"
+                        },
+                        new
+                        {
+                            ConceptId = 254,
+                            LanguageCode = "en",
+                            ExampleSentence = "This theory is still being tested.",
+                            Term = "Theory"
+                        },
+                        new
+                        {
+                            ConceptId = 254,
+                            LanguageCode = "tr",
+                            Term = "Kuram"
+                        },
+                        new
+                        {
+                            ConceptId = 255,
+                            LanguageCode = "en",
+                            ExampleSentence = "The sun gives us energy every day.",
+                            Term = "Energy"
+                        },
+                        new
+                        {
+                            ConceptId = 255,
+                            LanguageCode = "tr",
+                            Term = "Enerji"
+                        },
+                        new
+                        {
+                            ConceptId = 256,
+                            LanguageCode = "en",
+                            ExampleSentence = "Gravity pulls everything towards the ground.",
+                            Term = "Gravity"
+                        },
+                        new
+                        {
+                            ConceptId = 256,
+                            LanguageCode = "tr",
+                            Term = "Yerçekimi"
+                        },
+                        new
+                        {
+                            ConceptId = 257,
+                            LanguageCode = "en",
+                            ExampleSentence = "Every living thing is made of cells.",
+                            Term = "Cell"
+                        },
+                        new
+                        {
+                            ConceptId = 257,
+                            LanguageCode = "tr",
+                            Term = "Hücre"
+                        },
+                        new
+                        {
+                            ConceptId = 258,
+                            LanguageCode = "en",
+                            ExampleSentence = "An atom is far too small to see.",
+                            Term = "Atom"
+                        },
+                        new
+                        {
+                            ConceptId = 258,
+                            LanguageCode = "tr",
+                            Term = "Atom"
+                        },
+                        new
+                        {
+                            ConceptId = 259,
+                            LanguageCode = "en",
+                            ExampleSentence = "Our planet is mostly covered by water.",
+                            Term = "Planet"
+                        },
+                        new
+                        {
+                            ConceptId = 259,
+                            LanguageCode = "tr",
+                            Term = "Gezegen"
+                        },
+                        new
+                        {
+                            ConceptId = 260,
+                            LanguageCode = "en",
+                            ExampleSentence = "She teaches chemistry at the university.",
+                            Term = "Chemistry"
+                        },
+                        new
+                        {
+                            ConceptId = 260,
+                            LanguageCode = "tr",
+                            Term = "Kimya"
+                        },
+                        new
+                        {
+                            ConceptId = 261,
+                            LanguageCode = "en",
+                            ExampleSentence = "Biology is the study of living things.",
+                            Term = "Biology"
+                        },
+                        new
+                        {
+                            ConceptId = 261,
+                            LanguageCode = "tr",
+                            Term = "Biyoloji"
+                        },
+                        new
+                        {
+                            ConceptId = 262,
+                            LanguageCode = "en",
+                            ExampleSentence = "There is strong evidence for this idea.",
+                            Term = "Evidence"
+                        },
+                        new
+                        {
+                            ConceptId = 262,
+                            LanguageCode = "tr",
+                            Term = "Kanıt"
+                        },
+                        new
+                        {
+                            ConceptId = 263,
+                            LanguageCode = "en",
+                            ExampleSentence = "The film lasted almost three hours.",
+                            Term = "Film"
+                        },
+                        new
+                        {
+                            ConceptId = 263,
+                            LanguageCode = "tr",
+                            Term = "Film"
+                        },
+                        new
+                        {
+                            ConceptId = 264,
+                            LanguageCode = "en",
+                            ExampleSentence = "There is a new cinema near the park.",
+                            Term = "Cinema"
+                        },
+                        new
+                        {
+                            ConceptId = 264,
+                            LanguageCode = "tr",
+                            Term = "Sinema"
+                        },
+                        new
+                        {
+                            ConceptId = 265,
+                            LanguageCode = "en",
+                            ExampleSentence = "The actor learned the whole script.",
+                            Term = "Actor"
+                        },
+                        new
+                        {
+                            ConceptId = 265,
+                            LanguageCode = "tr",
+                            Term = "Oyuncu"
+                        },
+                        new
+                        {
+                            ConceptId = 266,
+                            LanguageCode = "en",
+                            ExampleSentence = "The director shot the scene twice.",
+                            Term = "Director"
+                        },
+                        new
+                        {
+                            ConceptId = 266,
+                            LanguageCode = "tr",
+                            Term = "Yönetmen"
+                        },
+                        new
+                        {
+                            ConceptId = 267,
+                            LanguageCode = "en",
+                            ExampleSentence = "That scene was filmed in one take.",
+                            Term = "Scene"
+                        },
+                        new
+                        {
+                            ConceptId = 267,
+                            LanguageCode = "tr",
+                            Term = "Sahne"
+                        },
+                        new
+                        {
+                            ConceptId = 268,
+                            LanguageCode = "en",
+                            ExampleSentence = "I watch films with subtitles.",
+                            Term = "Subtitle"
+                        },
+                        new
+                        {
+                            ConceptId = 268,
+                            LanguageCode = "tr",
+                            Term = "Altyazı"
+                        },
+                        new
+                        {
+                            ConceptId = 269,
+                            LanguageCode = "en",
+                            ExampleSentence = "We chose a comedy for the evening.",
+                            Term = "Comedy"
+                        },
+                        new
+                        {
+                            ConceptId = 269,
+                            LanguageCode = "tr",
+                            Term = "Komedi"
+                        },
+                        new
+                        {
+                            ConceptId = 270,
+                            LanguageCode = "en",
+                            ExampleSentence = "The drama moved everyone in the room.",
+                            Term = "Drama"
+                        },
+                        new
+                        {
+                            ConceptId = 270,
+                            LanguageCode = "tr",
+                            Term = "Dram"
+                        },
+                        new
+                        {
+                            ConceptId = 271,
+                            LanguageCode = "en",
+                            ExampleSentence = "The series has four seasons.",
+                            Term = "Series"
+                        },
+                        new
+                        {
+                            ConceptId = 271,
+                            LanguageCode = "tr",
+                            Term = "Dizi"
+                        },
+                        new
+                        {
+                            ConceptId = 272,
+                            LanguageCode = "en",
+                            ExampleSentence = "The last episode airs on Sunday.",
+                            Term = "Episode"
+                        },
+                        new
+                        {
+                            ConceptId = 272,
+                            LanguageCode = "tr",
+                            Term = "Bölüm"
+                        },
+                        new
+                        {
+                            ConceptId = 273,
+                            LanguageCode = "en",
+                            ExampleSentence = "Nobody expected that ending.",
+                            Term = "Ending"
+                        },
+                        new
+                        {
+                            ConceptId = 273,
+                            LanguageCode = "tr",
+                            Term = "Son"
+                        },
+                        new
+                        {
+                            ConceptId = 274,
+                            LanguageCode = "en",
+                            ExampleSentence = "My favourite character appears late.",
+                            Term = "Character"
+                        },
+                        new
+                        {
+                            ConceptId = 274,
+                            LanguageCode = "tr",
+                            Term = "Karakter"
+                        },
+                        new
+                        {
+                            ConceptId = 275,
+                            LanguageCode = "en",
+                            ExampleSentence = "The game takes about ten hours.",
+                            Term = "Game"
+                        },
+                        new
+                        {
+                            ConceptId = 275,
+                            LanguageCode = "tr",
+                            Term = "Oyun"
+                        },
+                        new
+                        {
+                            ConceptId = 276,
+                            LanguageCode = "en",
+                            ExampleSentence = "He finished the last level yesterday.",
+                            Term = "Level"
+                        },
+                        new
+                        {
+                            ConceptId = 276,
+                            LanguageCode = "tr",
+                            Term = "Seviye"
+                        },
+                        new
+                        {
+                            ConceptId = 277,
+                            LanguageCode = "en",
+                            ExampleSentence = "The console is connected to the television.",
+                            Term = "Console"
+                        },
+                        new
+                        {
+                            ConceptId = 277,
+                            LanguageCode = "tr",
+                            Term = "Konsol"
+                        },
+                        new
+                        {
+                            ConceptId = 278,
+                            LanguageCode = "en",
+                            ExampleSentence = "My controller needs new batteries.",
+                            Term = "Controller"
+                        },
+                        new
+                        {
+                            ConceptId = 278,
+                            LanguageCode = "tr",
+                            Term = "Kumanda"
+                        },
+                        new
+                        {
+                            ConceptId = 279,
+                            LanguageCode = "en",
+                            ExampleSentence = "This mission is harder than the others.",
+                            Term = "Mission"
+                        },
+                        new
+                        {
+                            ConceptId = 279,
+                            LanguageCode = "tr",
+                            Term = "Görev"
+                        },
+                        new
+                        {
+                            ConceptId = 280,
+                            LanguageCode = "en",
+                            ExampleSentence = "You get a reward for finishing early.",
+                            Term = "Reward"
+                        },
+                        new
+                        {
+                            ConceptId = 280,
+                            LanguageCode = "tr",
+                            Term = "Ödül"
+                        },
+                        new
+                        {
+                            ConceptId = 281,
+                            LanguageCode = "en",
+                            ExampleSentence = "The tournament starts next weekend.",
+                            Term = "Tournament"
+                        },
+                        new
+                        {
+                            ConceptId = 281,
+                            LanguageCode = "tr",
+                            Term = "Turnuva"
+                        },
+                        new
+                        {
+                            ConceptId = 282,
+                            LanguageCode = "en",
+                            ExampleSentence = "She unlocked every achievement.",
+                            Term = "Achievement"
+                        },
+                        new
+                        {
+                            ConceptId = 282,
+                            LanguageCode = "tr",
+                            Term = "Başarım"
+                        },
+                        new
+                        {
+                            ConceptId = 283,
+                            LanguageCode = "en",
+                            ExampleSentence = "The puzzle took me an hour to solve.",
+                            Term = "Puzzle"
+                        },
+                        new
+                        {
+                            ConceptId = 283,
+                            LanguageCode = "tr",
+                            Term = "Bulmaca"
+                        },
+                        new
+                        {
+                            ConceptId = 284,
+                            LanguageCode = "en",
+                            ExampleSentence = "A better strategy would save time.",
+                            Term = "Strategy"
+                        },
+                        new
+                        {
+                            ConceptId = 284,
+                            LanguageCode = "tr",
+                            Term = "Strateji"
+                        },
+                        new
+                        {
+                            ConceptId = 285,
+                            LanguageCode = "en",
+                            ExampleSentence = "My opponent played very carefully.",
+                            Term = "Opponent"
+                        },
+                        new
+                        {
+                            ConceptId = 285,
+                            LanguageCode = "tr",
+                            Term = "Rakip"
+                        },
+                        new
+                        {
+                            ConceptId = 286,
+                            LanguageCode = "en",
+                            ExampleSentence = "The final challenge is optional.",
+                            Term = "Challenge"
+                        },
+                        new
+                        {
+                            ConceptId = 286,
+                            LanguageCode = "tr",
+                            Term = "Meydan okuma"
+                        },
+                        new
+                        {
+                            ConceptId = 1,
+                            LanguageCode = "de",
+                            ExampleSentence = "Hallo, schön dich kennenzulernen.",
+                            Term = "Hallo"
+                        },
+                        new
+                        {
+                            ConceptId = 2,
+                            LanguageCode = "de",
+                            ExampleSentence = "Guten Morgen, hast du gut geschlafen?",
+                            Term = "Guten Morgen"
+                        },
+                        new
+                        {
+                            ConceptId = 3,
+                            LanguageCode = "de",
+                            ExampleSentence = "Guten Abend, kommen Sie bitte herein.",
+                            Term = "Guten Abend"
+                        },
+                        new
+                        {
+                            ConceptId = 4,
+                            LanguageCode = "de",
+                            ExampleSentence = "Gute Nacht, bis morgen.",
+                            Term = "Gute Nacht"
+                        },
+                        new
+                        {
+                            ConceptId = 5,
+                            LanguageCode = "de",
+                            ExampleSentence = "Auf Wiedersehen, pass auf dich auf.",
+                            Term = "Auf Wiedersehen"
+                        },
+                        new
+                        {
+                            ConceptId = 6,
+                            LanguageCode = "de",
+                            ExampleSentence = "Danke für deine ganze Hilfe.",
+                            Term = "Danke"
+                        },
+                        new
+                        {
+                            ConceptId = 7,
+                            LanguageCode = "de",
+                            ExampleSentence = "Bitte warten Sie hier einen Moment.",
+                            Term = "Bitte"
+                        },
+                        new
+                        {
+                            ConceptId = 8,
+                            LanguageCode = "de",
+                            ExampleSentence = "Entschuldigung, ich komme zu spät.",
+                            Term = "Entschuldigung"
+                        },
+                        new
+                        {
+                            ConceptId = 9,
+                            LanguageCode = "de",
+                            ExampleSentence = "Entschuldigen Sie, wo ist der Bahnhof?",
+                            Term = "Entschuldigen Sie"
+                        },
+                        new
+                        {
+                            ConceptId = 10,
+                            LanguageCode = "de",
+                            ExampleSentence = "Ja, das klingt gut für mich.",
+                            Term = "Ja"
+                        },
+                        new
+                        {
+                            ConceptId = 11,
+                            LanguageCode = "de",
+                            ExampleSentence = "Nein, vielen Dank.",
+                            Term = "Nein"
+                        },
+                        new
+                        {
+                            ConceptId = 12,
+                            LanguageCode = "de",
+                            ExampleSentence = "Willkommen in unserem Haus.",
+                            Term = "Willkommen"
+                        },
+                        new
+                        {
+                            ConceptId = 1,
+                            LanguageCode = "es",
+                            ExampleSentence = "Hola, encantado de conocerte.",
+                            Term = "Hola"
+                        },
+                        new
+                        {
+                            ConceptId = 2,
+                            LanguageCode = "es",
+                            ExampleSentence = "Buenos días, ¿has dormido bien?",
+                            Term = "Buenos días"
+                        },
+                        new
+                        {
+                            ConceptId = 3,
+                            LanguageCode = "es",
+                            ExampleSentence = "Buenas tardes, pase usted.",
+                            Term = "Buenas tardes"
+                        },
+                        new
+                        {
+                            ConceptId = 4,
+                            LanguageCode = "es",
+                            ExampleSentence = "Buenas noches, hasta mañana.",
+                            Term = "Buenas noches"
+                        },
+                        new
+                        {
+                            ConceptId = 5,
+                            LanguageCode = "es",
+                            ExampleSentence = "Adiós, cuídate mucho.",
+                            Term = "Adiós"
+                        },
+                        new
+                        {
+                            ConceptId = 6,
+                            LanguageCode = "es",
+                            ExampleSentence = "Gracias por toda tu ayuda.",
+                            Term = "Gracias"
+                        },
+                        new
+                        {
+                            ConceptId = 7,
+                            LanguageCode = "es",
+                            ExampleSentence = "Por favor, espere aquí un momento.",
+                            Term = "Por favor"
+                        },
+                        new
+                        {
+                            ConceptId = 8,
+                            LanguageCode = "es",
+                            ExampleSentence = "Lo siento, voy con retraso.",
+                            Term = "Lo siento"
+                        },
+                        new
+                        {
+                            ConceptId = 9,
+                            LanguageCode = "es",
+                            ExampleSentence = "Perdone, ¿dónde está la estación?",
+                            Term = "Perdone"
+                        },
+                        new
+                        {
+                            ConceptId = 10,
+                            LanguageCode = "es",
+                            ExampleSentence = "Sí, me parece bien.",
+                            Term = "Sí"
+                        },
+                        new
+                        {
+                            ConceptId = 11,
+                            LanguageCode = "es",
+                            ExampleSentence = "No, muchas gracias.",
+                            Term = "No"
+                        },
+                        new
+                        {
+                            ConceptId = 12,
+                            LanguageCode = "es",
+                            ExampleSentence = "Bienvenido a nuestra casa.",
+                            Term = "Bienvenido"
+                        },
+                        new
+                        {
+                            ConceptId = 1,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Bonjour, enchanté de vous rencontrer.",
+                            Term = "Bonjour"
+                        },
+                        new
+                        {
+                            ConceptId = 2,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Bonjour, avez-vous bien dormi ?",
+                            Term = "Bonjour"
+                        },
+                        new
+                        {
+                            ConceptId = 3,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Bonsoir, entrez je vous prie.",
+                            Term = "Bonsoir"
+                        },
+                        new
+                        {
+                            ConceptId = 4,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Bonne nuit, à demain.",
+                            Term = "Bonne nuit"
+                        },
+                        new
+                        {
+                            ConceptId = 5,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Au revoir, prenez soin de vous.",
+                            Term = "Au revoir"
+                        },
+                        new
+                        {
+                            ConceptId = 6,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Merci pour toute votre aide.",
+                            Term = "Merci"
+                        },
+                        new
+                        {
+                            ConceptId = 7,
+                            LanguageCode = "fr",
+                            ExampleSentence = "S'il vous plaît, attendez ici un instant.",
+                            Term = "S'il vous plaît"
+                        },
+                        new
+                        {
+                            ConceptId = 8,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Désolé, je suis en retard.",
+                            Term = "Désolé"
+                        },
+                        new
+                        {
+                            ConceptId = 9,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Excusez-moi, où est la gare ?",
+                            Term = "Excusez-moi"
+                        },
+                        new
+                        {
+                            ConceptId = 10,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Oui, cela me convient.",
+                            Term = "Oui"
+                        },
+                        new
+                        {
+                            ConceptId = 11,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Non, merci beaucoup.",
+                            Term = "Non"
+                        },
+                        new
+                        {
+                            ConceptId = 12,
+                            LanguageCode = "fr",
+                            ExampleSentence = "Bienvenue chez nous.",
+                            Term = "Bienvenue"
+                        });
+                });
+
             modelBuilder.Entity("VocabGrid.Entities.DailyStudySummary", b =>
                 {
                     b.Property<long>("Id")
@@ -3359,11 +9694,17 @@ namespace VocabGrid.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<long>("UserWordID"));
 
+                    b.Property<int?>("ConceptId")
+                        .HasColumnType("int");
+
                     b.Property<double>("EaseFactor")
                         .HasColumnType("float");
 
                     b.Property<int>("IntervalDays")
                         .HasColumnType("int");
+
+                    b.Property<string>("LanguageCode")
+                        .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("LastRating")
                         .HasMaxLength(20)
@@ -3384,18 +9725,27 @@ namespace VocabGrid.Migrations
                     b.Property<int>("UserID")
                         .HasColumnType("int");
 
-                    b.Property<int>("WordID")
+                    b.Property<int?>("WordID")
                         .HasColumnType("int");
 
                     b.HasKey("UserWordID");
 
+                    b.HasIndex("ConceptId");
+
                     b.HasIndex("WordID");
 
                     b.HasIndex("UserID", "WordID")
-                        .IsUnique();
+                        .IsUnique()
+                        .HasFilter("[WordID] IS NOT NULL");
+
+                    b.HasIndex("UserID", "ConceptId", "LanguageCode")
+                        .IsUnique()
+                        .HasFilter("[ConceptId] IS NOT NULL");
 
                     b.ToTable("UserWordProgresses", t =>
                         {
+                            t.HasCheckConstraint("CK_UserWordProgress_CardOrConcept", "([WordID] IS NOT NULL AND [ConceptId] IS NULL AND [LanguageCode] IS NULL) OR ([WordID] IS NULL AND [ConceptId] IS NOT NULL AND [LanguageCode] IS NOT NULL)");
+
                             t.HasCheckConstraint("CK_UserWordProgress_Counters", "[ReviewCount] >= 0 AND [IntervalDays] >= 0");
 
                             t.HasCheckConstraint("CK_UserWordProgress_EaseFactor", "[EaseFactor] BETWEEN 1.3 AND 3.0");
@@ -7617,6 +13967,35 @@ namespace VocabGrid.Migrations
                         });
                 });
 
+            modelBuilder.Entity("VocabGrid.Entities.Concept", b =>
+                {
+                    b.HasOne("VocabGrid.Entities.Category", "Category")
+                        .WithMany()
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Category");
+                });
+
+            modelBuilder.Entity("VocabGrid.Entities.ConceptTranslation", b =>
+                {
+                    b.HasOne("VocabGrid.Entities.Concept", "Concept")
+                        .WithMany("Translations")
+                        .HasForeignKey("ConceptId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("VocabGrid.Entities.Language", "Language")
+                        .WithMany()
+                        .HasForeignKey("LanguageCode")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Concept");
+
+                    b.Navigation("Language");
+                });
+
             modelBuilder.Entity("VocabGrid.Entities.DailyStudySummary", b =>
                 {
                     b.HasOne("VocabGrid.Entities.User", "User")
@@ -7884,6 +14263,11 @@ namespace VocabGrid.Migrations
 
             modelBuilder.Entity("VocabGrid.Entities.UserWordProgress", b =>
                 {
+                    b.HasOne("VocabGrid.Entities.Concept", "Concept")
+                        .WithMany()
+                        .HasForeignKey("ConceptId")
+                        .OnDelete(DeleteBehavior.Cascade);
+
                     b.HasOne("VocabGrid.Entities.User", "User")
                         .WithMany("UserWordProgresses")
                         .HasForeignKey("UserID")
@@ -7893,8 +14277,9 @@ namespace VocabGrid.Migrations
                     b.HasOne("VocabGrid.Entities.Vocabulary", "Vocabulary")
                         .WithMany("UserWordProgresses")
                         .HasForeignKey("WordID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Cascade);
+
+                    b.Navigation("Concept");
 
                     b.Navigation("User");
 
@@ -7947,6 +14332,11 @@ namespace VocabGrid.Migrations
                     b.Navigation("UserCategories");
 
                     b.Navigation("Vocabularies");
+                });
+
+            modelBuilder.Entity("VocabGrid.Entities.Concept", b =>
+                {
+                    b.Navigation("Translations");
                 });
 
             modelBuilder.Entity("VocabGrid.Entities.Deck", b =>
