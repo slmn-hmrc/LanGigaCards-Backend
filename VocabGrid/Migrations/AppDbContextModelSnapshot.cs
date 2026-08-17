@@ -804,6 +804,42 @@ namespace VocabGrid.Migrations
                             Level = "B2",
                             OrderIndex = 20,
                             Title = "Communication"
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Pets, farm animals and wildlife",
+                            Level = "A2",
+                            OrderIndex = 21,
+                            Title = "Animals"
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Research, nature's rules and the lab",
+                            Level = "B1",
+                            OrderIndex = 22,
+                            Title = "Science"
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Watching, describing and discussing film",
+                            Level = "B1",
+                            OrderIndex = 23,
+                            Title = "Film and Cinema"
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Playing, competing and progressing",
+                            Level = "B1",
+                            OrderIndex = 24,
+                            Title = "Gaming"
                         });
                 });
 
@@ -2011,6 +2047,246 @@ namespace VocabGrid.Migrations
                         {
                             LessonID = 20,
                             WordID = 5120
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5121
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5122
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5123
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5124
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5125
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5126
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5127
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5128
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5129
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5130
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5131
+                        },
+                        new
+                        {
+                            LessonID = 21,
+                            WordID = 5132
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5133
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5134
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5135
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5136
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5137
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5138
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5139
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5140
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5141
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5142
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5143
+                        },
+                        new
+                        {
+                            LessonID = 22,
+                            WordID = 5144
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5145
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5146
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5147
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5148
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5149
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5150
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5151
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5152
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5153
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5154
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5155
+                        },
+                        new
+                        {
+                            LessonID = 23,
+                            WordID = 5156
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5157
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5158
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5159
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5160
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5161
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5162
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5163
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5164
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5165
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5166
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5167
+                        },
+                        new
+                        {
+                            LessonID = 24,
+                            WordID = 5168
                         });
                 });
 
@@ -3117,6 +3393,9 @@ namespace VocabGrid.Migrations
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
 
+                    b.Property<int?>("CategoryId")
+                        .HasColumnType("int");
+
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
@@ -3150,6 +3429,8 @@ namespace VocabGrid.Migrations
 
                     b.HasIndex("Translation");
 
+                    b.HasIndex("CategoryId", "DeckId");
+
                     b.HasIndex("DeckId", "Term");
 
                     b.ToTable("Vocabularies", t =>
@@ -3161,6 +3442,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1001,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Hello, nice to meet you.",
                             Term = "Hello",
@@ -3169,6 +3451,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1002,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Good morning, did you sleep well?",
                             Term = "Good morning",
@@ -3177,6 +3460,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1003,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Good evening, please come in.",
                             Term = "Good evening",
@@ -3185,6 +3469,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1004,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Good night, see you tomorrow.",
                             Term = "Good night",
@@ -3193,6 +3478,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1005,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Goodbye, take care of yourself.",
                             Term = "Goodbye",
@@ -3201,6 +3487,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1006,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Thank you for all your help.",
                             Term = "Thank you",
@@ -3209,6 +3496,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1007,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Please wait here for a moment.",
                             Term = "Please",
@@ -3217,6 +3505,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1008,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Sorry, I am running late.",
                             Term = "Sorry",
@@ -3225,6 +3514,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1009,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Excuse me, where is the station?",
                             Term = "Excuse me",
@@ -3233,6 +3523,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1010,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Yes, that sounds good to me.",
                             Term = "Yes",
@@ -3241,6 +3532,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1011,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "No, thank you very much.",
                             Term = "No",
@@ -3249,6 +3541,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1012,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Welcome to our home.",
                             Term = "Welcome",
@@ -3257,6 +3550,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1013,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Could I have a glass of water?",
                             Term = "Water",
@@ -3265,6 +3559,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1014,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The bread is still warm.",
                             Term = "Bread",
@@ -3273,6 +3568,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1015,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She drinks milk every morning.",
                             Term = "Milk",
@@ -3281,6 +3577,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1016,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Would you like a cup of tea?",
                             Term = "Tea",
@@ -3289,6 +3586,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1017,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I drink coffee after lunch.",
                             Term = "Coffee",
@@ -3297,6 +3595,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1018,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This apple is very sweet.",
                             Term = "Apple",
@@ -3305,6 +3604,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1019,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We bought cheese and olives.",
                             Term = "Cheese",
@@ -3313,6 +3613,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1020,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He ate one egg for breakfast.",
                             Term = "Egg",
@@ -3321,6 +3622,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1021,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The rice is cooked with butter.",
                             Term = "Rice",
@@ -3329,6 +3631,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1022,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The meat is on the grill.",
                             Term = "Meat",
@@ -3337,6 +3640,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1023,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Please pass me the salt.",
                             Term = "Salt",
@@ -3345,6 +3649,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1024,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "No sugar in my coffee, thanks.",
                             Term = "Sugar",
@@ -3353,6 +3658,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1025,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I only need one ticket.",
                             Term = "One",
@@ -3361,6 +3667,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1026,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We waited two hours.",
                             Term = "Two",
@@ -3369,6 +3676,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1027,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "There are three rooms upstairs.",
                             Term = "Three",
@@ -3377,6 +3685,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1028,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The table seats four people.",
                             Term = "Four",
@@ -3385,6 +3694,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1029,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The shop opens at five.",
                             Term = "Five",
@@ -3393,6 +3703,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1030,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She has six brothers and sisters.",
                             Term = "Six",
@@ -3401,6 +3712,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1031,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The week has seven days.",
                             Term = "Seven",
@@ -3409,6 +3721,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1032,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He works eight hours a day.",
                             Term = "Eight",
@@ -3417,6 +3730,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1033,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The train leaves at nine.",
                             Term = "Nine",
@@ -3425,6 +3739,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1034,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Give me ten minutes.",
                             Term = "Ten",
@@ -3433,6 +3748,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1035,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The book has a hundred pages.",
                             Term = "Hundred",
@@ -3441,6 +3757,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1036,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A thousand people came.",
                             Term = "Thousand",
@@ -3449,6 +3766,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1037,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Today is a busy day.",
                             Term = "Today",
@@ -3457,6 +3775,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1038,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We will finish it tomorrow.",
                             Term = "Tomorrow",
@@ -3465,6 +3784,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1039,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Yesterday it rained all day.",
                             Term = "Yesterday",
@@ -3473,6 +3793,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1040,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The course starts on Monday.",
                             Term = "Monday",
@@ -3481,6 +3802,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1041,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I have a meeting on Tuesday.",
                             Term = "Tuesday",
@@ -3489,6 +3811,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1042,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Wednesday is my day off.",
                             Term = "Wednesday",
@@ -3497,6 +3820,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1043,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We travel on Thursday.",
                             Term = "Thursday",
@@ -3505,6 +3829,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1044,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The office closes early on Friday.",
                             Term = "Friday",
@@ -3513,6 +3838,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1045,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "On Saturday we visit my parents.",
                             Term = "Saturday",
@@ -3521,6 +3847,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1046,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Sunday is for resting.",
                             Term = "Sunday",
@@ -3529,6 +3856,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1047,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I will be away for a week.",
                             Term = "Week",
@@ -3537,6 +3865,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1048,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The rent is due every month.",
                             Term = "Month",
@@ -3545,6 +3874,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1049,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My mother is a teacher.",
                             Term = "Mother",
@@ -3553,6 +3883,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1050,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "His father works at the hospital.",
                             Term = "Father",
@@ -3561,6 +3892,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1051,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My sister lives abroad.",
                             Term = "Sister",
@@ -3569,6 +3901,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1052,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Her brother plays football.",
                             Term = "Brother",
@@ -3577,6 +3910,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1053,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Their daughter starts school today.",
                             Term = "Daughter",
@@ -3585,6 +3919,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1054,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Our son is learning to drive.",
                             Term = "Son",
@@ -3593,6 +3928,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1055,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My grandmother makes wonderful soup.",
                             Term = "Grandmother",
@@ -3601,6 +3937,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1056,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Grandfather tells the best stories.",
                             Term = "Grandfather",
@@ -3609,6 +3946,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1057,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My spouse is waiting outside.",
                             Term = "Spouse",
@@ -3617,6 +3955,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1058,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The child is asleep.",
                             Term = "Child",
@@ -3625,6 +3964,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1059,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A friend is coming for dinner.",
                             Term = "Friend",
@@ -3633,6 +3973,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1060,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The whole family came together.",
                             Term = "Family",
@@ -3641,6 +3982,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1061,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She wore a red coat.",
                             Term = "Red",
@@ -3649,6 +3991,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1062,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sky is clear and blue.",
                             Term = "Blue",
@@ -3657,6 +4000,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1063,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The garden is very green.",
                             Term = "Green",
@@ -3665,6 +4009,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1064,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He painted the door yellow.",
                             Term = "Yellow",
@@ -3673,6 +4018,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1065,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I bought black shoes.",
                             Term = "Black",
@@ -3681,6 +4027,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1066,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The walls are white.",
                             Term = "White",
@@ -3689,6 +4036,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1067,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sunset turned orange.",
                             Term = "Orange",
@@ -3697,6 +4045,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1068,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "These flowers are purple.",
                             Term = "Purple",
@@ -3705,6 +4054,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1069,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He has brown eyes.",
                             Term = "Brown",
@@ -3713,6 +4063,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1070,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sky looks grey today.",
                             Term = "Grey",
@@ -3721,6 +4072,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1071,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The airport is far from the centre.",
                             Term = "Airport",
@@ -3729,6 +4081,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1072,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We met at the station.",
                             Term = "Station",
@@ -3737,6 +4090,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1073,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I bought a return ticket.",
                             Term = "Ticket",
@@ -3745,6 +4099,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1074,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The hotel is next to the museum.",
                             Term = "Hotel",
@@ -3753,6 +4108,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1075,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Turn left at the corner.",
                             Term = "Left",
@@ -3761,6 +4117,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1076,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The bank is on your right.",
                             Term = "Right",
@@ -3769,6 +4126,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1077,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Go straight for two streets.",
                             Term = "Straight",
@@ -3777,6 +4135,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1078,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Let me look at the map.",
                             Term = "Map",
@@ -3785,6 +4144,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1079,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My luggage is still in the car.",
                             Term = "Luggage",
@@ -3793,6 +4153,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1080,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Please show me your passport.",
                             Term = "Passport",
@@ -3801,6 +4162,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1081,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This road leads to the sea.",
                             Term = "Road",
@@ -3809,6 +4171,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1082,
+                            CategoryId = 2,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We crossed the old bridge.",
                             Term = "Bridge",
@@ -3817,6 +4180,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1083,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I start work at nine.",
                             Term = "Work",
@@ -3825,6 +4189,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1084,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Her office is on the third floor.",
                             Term = "Office",
@@ -3833,6 +4198,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1085,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The meeting lasted an hour.",
                             Term = "Meeting",
@@ -3841,6 +4207,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1086,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Our teacher explained it twice.",
                             Term = "Teacher",
@@ -3849,6 +4216,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1087,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Every student needs a notebook.",
                             Term = "Student",
@@ -3857,6 +4225,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1088,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The school is closed today.",
                             Term = "School",
@@ -3865,6 +4234,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1089,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This book is easy to read.",
                             Term = "Book",
@@ -3873,6 +4243,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1090,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Can I borrow your pen?",
                             Term = "Pen",
@@ -3881,6 +4252,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1091,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "That is a good question.",
                             Term = "Question",
@@ -3889,6 +4261,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1092,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I do not know the answer.",
                             Term = "Answer",
@@ -3897,6 +4270,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1093,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The exam starts at ten.",
                             Term = "Exam",
@@ -3905,6 +4279,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1094,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He finished his homework early.",
                             Term = "Homework",
@@ -3913,6 +4288,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1095,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My head hurts a little.",
                             Term = "Head",
@@ -3921,6 +4297,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1096,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Wash your hands before dinner.",
                             Term = "Hand",
@@ -3929,6 +4306,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1097,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Something is in my eye.",
                             Term = "Eye",
@@ -3937,6 +4315,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1098,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He whispered in my ear.",
                             Term = "Ear",
@@ -3945,6 +4324,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1099,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The doctor listened to my heart.",
                             Term = "Heart",
@@ -3953,6 +4333,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1100,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "You should see a doctor.",
                             Term = "Doctor",
@@ -3961,6 +4342,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1101,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The hospital is open all night.",
                             Term = "Hospital",
@@ -3969,6 +4351,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1102,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Take this medicine after meals.",
                             Term = "Medicine",
@@ -3977,6 +4360,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1103,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The pain is much better now.",
                             Term = "Pain",
@@ -3985,6 +4369,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1104,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The child has a fever.",
                             Term = "Fever",
@@ -3993,6 +4378,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1105,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My left foot is swollen.",
                             Term = "Foot",
@@ -4001,6 +4387,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1106,
+                            CategoryId = 10,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This tooth has been hurting.",
                             Term = "Tooth",
@@ -4009,6 +4396,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1107,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Their house has a red roof.",
                             Term = "House",
@@ -4017,6 +4405,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1108,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Please close the door.",
                             Term = "Door",
@@ -4025,6 +4414,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1109,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Open the window for some air.",
                             Term = "Window",
@@ -4033,6 +4423,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1110,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She is cooking in the kitchen.",
                             Term = "Kitchen",
@@ -4041,6 +4432,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1111,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Put the plates on the table.",
                             Term = "Table",
@@ -4049,6 +4441,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1112,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This chair is broken.",
                             Term = "Chair",
@@ -4057,6 +4450,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1113,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The bed is by the window.",
                             Term = "Bed",
@@ -4065,6 +4459,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1114,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I cannot find my key.",
                             Term = "Key",
@@ -4073,6 +4468,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1115,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The room is very quiet.",
                             Term = "Room",
@@ -4081,6 +4477,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1116,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We had tea in the garden.",
                             Term = "Garden",
@@ -4089,6 +4486,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1117,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The car will not start.",
                             Term = "Car",
@@ -4097,6 +4495,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 1118,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I forgot my money at home.",
                             Term = "Money",
@@ -4105,6 +4504,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5001,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The rain started just after lunch.",
                             Term = "Rain",
@@ -4113,6 +4513,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5002,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The snow covered the whole garden.",
                             Term = "Snow",
@@ -4121,6 +4522,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5003,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sun came out in the afternoon.",
                             Term = "Sun",
@@ -4129,6 +4531,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5004,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A dark cloud is coming from the west.",
                             Term = "Cloud",
@@ -4137,6 +4540,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5005,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The wind is strong near the coast.",
                             Term = "Wind",
@@ -4145,6 +4549,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5006,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The storm lasted all night.",
                             Term = "Storm",
@@ -4153,6 +4558,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5007,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Thick fog closed the airport.",
                             Term = "Fog",
@@ -4161,6 +4567,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5008,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The temperature drops quickly at night.",
                             Term = "Temperature",
@@ -4169,6 +4576,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5009,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Take an umbrella, it might rain.",
                             Term = "Umbrella",
@@ -4177,6 +4585,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5010,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Spring is my favourite season.",
                             Term = "Season",
@@ -4185,6 +4594,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5011,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The water is warm enough to swim.",
                             Term = "Warm",
@@ -4193,6 +4603,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5012,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "It was freezing on the mountain.",
                             Term = "Freezing",
@@ -4201,6 +4612,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5013,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She looked happy with the result.",
                             Term = "Happy",
@@ -4209,6 +4621,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5014,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He felt sad after the news.",
                             Term = "Sad",
@@ -4217,6 +4630,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5015,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Do not answer while you are angry.",
                             Term = "Angry",
@@ -4225,6 +4639,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5016,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I am too tired to study tonight.",
                             Term = "Tired",
@@ -4233,6 +4648,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5017,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The child was afraid of the dark.",
                             Term = "Afraid",
@@ -4241,6 +4657,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5018,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We were surprised by the question.",
                             Term = "Surprised",
@@ -4249,6 +4666,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5019,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "They are excited about the trip.",
                             Term = "Excited",
@@ -4257,6 +4675,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5020,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He got bored during the lecture.",
                             Term = "Bored",
@@ -4265,6 +4684,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5021,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Her parents are proud of her.",
                             Term = "Proud",
@@ -4273,6 +4693,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5022,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Try to stay calm and breathe.",
                             Term = "Calm",
@@ -4281,6 +4702,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5023,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I am worried about the exam.",
                             Term = "Worried",
@@ -4289,6 +4711,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5024,
+                            CategoryId = 12,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He felt lonely in the new city.",
                             Term = "Lonely",
@@ -4297,6 +4720,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5025,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The price includes delivery.",
                             Term = "Price",
@@ -4305,6 +4729,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5026,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Students get a small discount.",
                             Term = "Discount",
@@ -4313,6 +4738,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5027,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Keep the receipt for the return.",
                             Term = "Receipt",
@@ -4321,6 +4747,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5028,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I would rather pay in cash.",
                             Term = "Cash",
@@ -4329,6 +4756,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5029,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Do you have this in a larger size?",
                             Term = "Size",
@@ -4337,6 +4765,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5030,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The shop closes at seven.",
                             Term = "Shop",
@@ -4345,6 +4774,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5031,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The customer asked for a refund.",
                             Term = "Customer",
@@ -4353,6 +4783,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5032,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "That jacket is too expensive.",
                             Term = "Expensive",
@@ -4361,6 +4792,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5033,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The market is cheaper than the mall.",
                             Term = "Cheap",
@@ -4369,6 +4801,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5034,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "They agreed to a full refund.",
                             Term = "Refund",
@@ -4377,6 +4810,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5035,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "There was a long queue at the till.",
                             Term = "Queue",
@@ -4385,6 +4819,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5036,
+                            CategoryId = 11,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Delivery takes three working days.",
                             Term = "Delivery",
@@ -4393,6 +4828,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5037,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "My computer restarted by itself.",
                             Term = "Computer",
@@ -4401,6 +4837,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5038,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The screen is too bright at night.",
                             Term = "Screen",
@@ -4409,6 +4846,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5039,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This keyboard is very quiet.",
                             Term = "Keyboard",
@@ -4417,6 +4855,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5040,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Never share your password.",
                             Term = "Password",
@@ -4425,6 +4864,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5041,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Save the file before you close it.",
                             Term = "File",
@@ -4433,6 +4873,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5042,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I sent you a message this morning.",
                             Term = "Message",
@@ -4441,6 +4882,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5043,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The battery lasts about a day.",
                             Term = "Battery",
@@ -4449,6 +4891,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5044,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The software needs an update.",
                             Term = "Software",
@@ -4457,6 +4900,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5045,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The network is down again.",
                             Term = "Network",
@@ -4465,6 +4909,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5046,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Download the file and open it.",
                             Term = "Download",
@@ -4473,6 +4918,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5047,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The update fixed the problem.",
                             Term = "Update",
@@ -4481,6 +4927,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5048,
+                            CategoryId = 4,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "You can use two devices at once.",
                             Term = "Device",
@@ -4489,6 +4936,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5049,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "An old tree stands by the gate.",
                             Term = "Tree",
@@ -4497,6 +4945,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5050,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She picked a flower for her mother.",
                             Term = "Flower",
@@ -4505,6 +4954,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5051,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The river runs through the town.",
                             Term = "River",
@@ -4513,6 +4963,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5052,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We climbed the mountain in summer.",
                             Term = "Mountain",
@@ -4521,6 +4972,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5053,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sea was calm that morning.",
                             Term = "Sea",
@@ -4529,6 +4981,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5054,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The forest is quiet after the rain.",
                             Term = "Forest",
@@ -4537,6 +4990,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5055,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The sky turned orange at sunset.",
                             Term = "Sky",
@@ -4545,6 +4999,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5056,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He threw a stone into the water.",
                             Term = "Stone",
@@ -4553,6 +5008,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5057,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We swam in the lake all afternoon.",
                             Term = "Lake",
@@ -4561,6 +5017,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5058,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The island is an hour away by boat.",
                             Term = "Island",
@@ -4569,6 +5026,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5059,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The beach was empty in October.",
                             Term = "Beach",
@@ -4577,6 +5035,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5060,
+                            CategoryId = 13,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A narrow road crosses the valley.",
                             Term = "Valley",
@@ -4585,6 +5044,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5061,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Our team plays on Saturday.",
                             Term = "Team",
@@ -4593,6 +5053,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5062,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "That player scored twice.",
                             Term = "Player",
@@ -4601,6 +5062,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5063,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The match ended in a draw.",
                             Term = "Match",
@@ -4609,6 +5071,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5064,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He scored a goal in the last minute.",
                             Term = "Goal",
@@ -4617,6 +5080,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5065,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The coach changed the whole plan.",
                             Term = "Coach",
@@ -4625,6 +5089,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5066,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Training starts at six in the morning.",
                             Term = "Training",
@@ -4633,6 +5098,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5067,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "What was the final score?",
                             Term = "Score",
@@ -4641,6 +5107,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5068,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The stadium was completely full.",
                             Term = "Stadium",
@@ -4649,6 +5116,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5069,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The referee stopped the game.",
                             Term = "Referee",
@@ -4657,6 +5125,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5070,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "It was an easy victory.",
                             Term = "Victory",
@@ -4665,6 +5134,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5071,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The defeat surprised everyone.",
                             Term = "Defeat",
@@ -4673,6 +5143,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5072,
+                            CategoryId = 9,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "An injury kept him out for a month.",
                             Term = "Injury",
@@ -4681,6 +5152,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5073,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "That song was written in the sixties.",
                             Term = "Song",
@@ -4689,6 +5161,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5074,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The singer forgot the second verse.",
                             Term = "Singer",
@@ -4697,6 +5170,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5075,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He plays the guitar every evening.",
                             Term = "Guitar",
@@ -4705,6 +5179,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5076,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The concert sold out in an hour.",
                             Term = "Concert",
@@ -4713,6 +5188,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5077,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The painting hangs in the hall.",
                             Term = "Painting",
@@ -4721,6 +5197,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5078,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The artist works with old photographs.",
                             Term = "Artist",
@@ -4729,6 +5206,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5079,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The museum is free on Mondays.",
                             Term = "Museum",
@@ -4737,6 +5215,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5080,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She walked onto the stage slowly.",
                             Term = "Stage",
@@ -4745,6 +5224,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5081,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The rhythm changes in the chorus.",
                             Term = "Rhythm",
@@ -4753,6 +5233,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5082,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The audience stood up and clapped.",
                             Term = "Audience",
@@ -4761,6 +5242,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5083,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The exhibition closes next week.",
                             Term = "Exhibition",
@@ -4769,6 +5251,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5084,
+                            CategoryId = 7,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A stone sculpture stands in the square.",
                             Term = "Sculpture",
@@ -4777,6 +5260,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5085,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "This recipe takes twenty minutes.",
                             Term = "Recipe",
@@ -4785,6 +5269,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5086,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Use a sharp knife for the onions.",
                             Term = "Knife",
@@ -4793,6 +5278,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5087,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Put the bread on a clean plate.",
                             Term = "Plate",
@@ -4801,6 +5287,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5088,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Add two spoons of sugar.",
                             Term = "Spoon",
@@ -4809,6 +5296,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5089,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The fork fell under the table.",
                             Term = "Fork",
@@ -4817,6 +5305,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5090,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Heat the oven before you start.",
                             Term = "Oven",
@@ -4825,6 +5314,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5091,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Boil the water for five minutes.",
                             Term = "Boil",
@@ -4833,6 +5323,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5092,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Fry the eggs in a little oil.",
                             Term = "Fry",
@@ -4841,6 +5332,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5093,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The soup has a strong taste.",
                             Term = "Taste",
@@ -4849,6 +5341,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5094,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The bread is fresh from this morning.",
                             Term = "Fresh",
@@ -4857,6 +5350,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5095,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Everything on the table was delicious.",
                             Term = "Delicious",
@@ -4865,6 +5359,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5096,
+                            CategoryId = 1,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "One ingredient is missing.",
                             Term = "Ingredient",
@@ -4873,6 +5368,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5097,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The bank opens at nine.",
                             Term = "Bank",
@@ -4881,6 +5377,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5098,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I opened a second account.",
                             Term = "Account",
@@ -4889,6 +5386,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5099,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The salary arrives on the first.",
                             Term = "Salary",
@@ -4897,6 +5395,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5100,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "They took a loan for the house.",
                             Term = "Loan",
@@ -4905,6 +5404,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5101,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Send the invoice by email.",
                             Term = "Invoice",
@@ -4913,6 +5413,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5102,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The payment did not go through.",
                             Term = "Payment",
@@ -4921,6 +5422,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5103,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "She keeps her savings in the bank.",
                             Term = "Savings",
@@ -4929,6 +5431,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5104,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He paid off the last of his debt.",
                             Term = "Debt",
@@ -4937,6 +5440,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5105,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The trip is outside our budget.",
                             Term = "Budget",
@@ -4945,6 +5449,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5106,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Which currency do they use there?",
                             Term = "Currency",
@@ -4953,6 +5458,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5107,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The tax is included in the price.",
                             Term = "Tax",
@@ -4961,6 +5467,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5108,
+                            CategoryId = 3,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The transfer takes one working day.",
                             Term = "Transfer",
@@ -4969,6 +5476,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5109,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "A letter arrived from the school.",
                             Term = "Letter",
@@ -4977,6 +5485,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5110,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "We had a long conversation.",
                             Term = "Conversation",
@@ -4985,6 +5494,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5111,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Her advice saved me a lot of time.",
                             Term = "Advice",
@@ -4993,6 +5503,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5112,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The news spread very quickly.",
                             Term = "News",
@@ -5001,6 +5512,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5113,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "He told the same story twice.",
                             Term = "Story",
@@ -5009,6 +5521,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5114,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Everyone gave a different opinion.",
                             Term = "Opinion",
@@ -5017,6 +5530,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5115,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "The translation is not quite right.",
                             Term = "Translation",
@@ -5025,6 +5539,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5116,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "His speech lasted ten minutes.",
                             Term = "Speech",
@@ -5033,6 +5548,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5117,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Can you explain that again?",
                             Term = "Explain",
@@ -5041,6 +5557,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5118,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "Please repeat the last sentence.",
                             Term = "Repeat",
@@ -5049,6 +5566,7 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5119,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "I agree with most of your points.",
                             Term = "Agree",
@@ -5057,10 +5575,443 @@ namespace VocabGrid.Migrations
                         new
                         {
                             WordID = 5120,
+                            CategoryId = 5,
                             CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             ExampleSentence = "It is fine to disagree politely.",
                             Term = "Disagree",
                             Translation = "Karşı çıkmak"
+                        },
+                        new
+                        {
+                            WordID = 5121,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The dog waited by the door.",
+                            Term = "Dog",
+                            Translation = "Köpek"
+                        },
+                        new
+                        {
+                            WordID = 5122,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Their cat sleeps all afternoon.",
+                            Term = "Cat",
+                            Translation = "Kedi"
+                        },
+                        new
+                        {
+                            WordID = 5123,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "A bird built its nest in the tree.",
+                            Term = "Bird",
+                            Translation = "Kuş"
+                        },
+                        new
+                        {
+                            WordID = 5124,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "We caught three fish in the lake.",
+                            Term = "Fish",
+                            Translation = "Balık"
+                        },
+                        new
+                        {
+                            WordID = 5125,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The horse ran across the field.",
+                            Term = "Horse",
+                            Translation = "At"
+                        },
+                        new
+                        {
+                            WordID = 5126,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The sheep stayed close together.",
+                            Term = "Sheep",
+                            Translation = "Koyun"
+                        },
+                        new
+                        {
+                            WordID = 5127,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The cow is grazing near the fence.",
+                            Term = "Cow",
+                            Translation = "İnek"
+                        },
+                        new
+                        {
+                            WordID = 5128,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The chicken laid an egg this morning.",
+                            Term = "Chicken",
+                            Translation = "Tavuk"
+                        },
+                        new
+                        {
+                            WordID = 5129,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "A rabbit disappeared into the bushes.",
+                            Term = "Rabbit",
+                            Translation = "Tavşan"
+                        },
+                        new
+                        {
+                            WordID = 5130,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The bear searched for food by the river.",
+                            Term = "Bear",
+                            Translation = "Ayı"
+                        },
+                        new
+                        {
+                            WordID = 5131,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "A wolf howled somewhere in the forest.",
+                            Term = "Wolf",
+                            Translation = "Kurt"
+                        },
+                        new
+                        {
+                            WordID = 5132,
+                            CategoryId = 15,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The lion rested under a tree.",
+                            Term = "Lion",
+                            Translation = "Aslan"
+                        },
+                        new
+                        {
+                            WordID = 5133,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Science explains how the world works.",
+                            Term = "Science",
+                            Translation = "Bilim"
+                        },
+                        new
+                        {
+                            WordID = 5134,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Her research took almost three years.",
+                            Term = "Research",
+                            Translation = "Araştırma"
+                        },
+                        new
+                        {
+                            WordID = 5135,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The experiment gave a surprising result.",
+                            Term = "Experiment",
+                            Translation = "Deney"
+                        },
+                        new
+                        {
+                            WordID = 5136,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "This theory is still being tested.",
+                            Term = "Theory",
+                            Translation = "Kuram"
+                        },
+                        new
+                        {
+                            WordID = 5137,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The sun gives us energy every day.",
+                            Term = "Energy",
+                            Translation = "Enerji"
+                        },
+                        new
+                        {
+                            WordID = 5138,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Gravity pulls everything towards the ground.",
+                            Term = "Gravity",
+                            Translation = "Yerçekimi"
+                        },
+                        new
+                        {
+                            WordID = 5139,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Every living thing is made of cells.",
+                            Term = "Cell",
+                            Translation = "Hücre"
+                        },
+                        new
+                        {
+                            WordID = 5140,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "An atom is far too small to see.",
+                            Term = "Atom",
+                            Translation = "Atom"
+                        },
+                        new
+                        {
+                            WordID = 5141,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Our planet is mostly covered by water.",
+                            Term = "Planet",
+                            Translation = "Gezegen"
+                        },
+                        new
+                        {
+                            WordID = 5142,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "She teaches chemistry at the university.",
+                            Term = "Chemistry",
+                            Translation = "Kimya"
+                        },
+                        new
+                        {
+                            WordID = 5143,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Biology is the study of living things.",
+                            Term = "Biology",
+                            Translation = "Biyoloji"
+                        },
+                        new
+                        {
+                            WordID = 5144,
+                            CategoryId = 14,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "There is strong evidence for this idea.",
+                            Term = "Evidence",
+                            Translation = "Kanıt"
+                        },
+                        new
+                        {
+                            WordID = 5145,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The film lasted almost three hours.",
+                            Term = "Film",
+                            Translation = "Film"
+                        },
+                        new
+                        {
+                            WordID = 5146,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "There is a new cinema near the park.",
+                            Term = "Cinema",
+                            Translation = "Sinema"
+                        },
+                        new
+                        {
+                            WordID = 5147,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The actor learned the whole script.",
+                            Term = "Actor",
+                            Translation = "Oyuncu"
+                        },
+                        new
+                        {
+                            WordID = 5148,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The director shot the scene twice.",
+                            Term = "Director",
+                            Translation = "Yönetmen"
+                        },
+                        new
+                        {
+                            WordID = 5149,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "That scene was filmed in one take.",
+                            Term = "Scene",
+                            Translation = "Sahne"
+                        },
+                        new
+                        {
+                            WordID = 5150,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "I watch films with subtitles.",
+                            Term = "Subtitle",
+                            Translation = "Altyazı"
+                        },
+                        new
+                        {
+                            WordID = 5151,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "We chose a comedy for the evening.",
+                            Term = "Comedy",
+                            Translation = "Komedi"
+                        },
+                        new
+                        {
+                            WordID = 5152,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The drama moved everyone in the room.",
+                            Term = "Drama",
+                            Translation = "Dram"
+                        },
+                        new
+                        {
+                            WordID = 5153,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The series has four seasons.",
+                            Term = "Series",
+                            Translation = "Dizi"
+                        },
+                        new
+                        {
+                            WordID = 5154,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The last episode airs on Sunday.",
+                            Term = "Episode",
+                            Translation = "Bölüm"
+                        },
+                        new
+                        {
+                            WordID = 5155,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "Nobody expected that ending.",
+                            Term = "Ending",
+                            Translation = "Son"
+                        },
+                        new
+                        {
+                            WordID = 5156,
+                            CategoryId = 6,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "My favourite character appears late.",
+                            Term = "Character",
+                            Translation = "Karakter"
+                        },
+                        new
+                        {
+                            WordID = 5157,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The game takes about ten hours.",
+                            Term = "Game",
+                            Translation = "Oyun"
+                        },
+                        new
+                        {
+                            WordID = 5158,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "He finished the last level yesterday.",
+                            Term = "Level",
+                            Translation = "Seviye"
+                        },
+                        new
+                        {
+                            WordID = 5159,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The console is connected to the television.",
+                            Term = "Console",
+                            Translation = "Konsol"
+                        },
+                        new
+                        {
+                            WordID = 5160,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "My controller needs new batteries.",
+                            Term = "Controller",
+                            Translation = "Kumanda"
+                        },
+                        new
+                        {
+                            WordID = 5161,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "This mission is harder than the others.",
+                            Term = "Mission",
+                            Translation = "Görev"
+                        },
+                        new
+                        {
+                            WordID = 5162,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "You get a reward for finishing early.",
+                            Term = "Reward",
+                            Translation = "Ödül"
+                        },
+                        new
+                        {
+                            WordID = 5163,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The tournament starts next weekend.",
+                            Term = "Tournament",
+                            Translation = "Turnuva"
+                        },
+                        new
+                        {
+                            WordID = 5164,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "She unlocked every achievement.",
+                            Term = "Achievement",
+                            Translation = "Başarım"
+                        },
+                        new
+                        {
+                            WordID = 5165,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The puzzle took me an hour to solve.",
+                            Term = "Puzzle",
+                            Translation = "Bulmaca"
+                        },
+                        new
+                        {
+                            WordID = 5166,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "A better strategy would save time.",
+                            Term = "Strategy",
+                            Translation = "Strateji"
+                        },
+                        new
+                        {
+                            WordID = 5167,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "My opponent played very carefully.",
+                            Term = "Opponent",
+                            Translation = "Rakip"
+                        },
+                        new
+                        {
+                            WordID = 5168,
+                            CategoryId = 8,
+                            CreatedAt = new DateTime(2026, 8, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            ExampleSentence = "The final challenge is optional.",
+                            Term = "Challenge",
+                            Translation = "Meydan okuma"
                         });
                 });
 
@@ -6916,10 +7867,17 @@ namespace VocabGrid.Migrations
 
             modelBuilder.Entity("VocabGrid.Entities.Vocabulary", b =>
                 {
+                    b.HasOne("VocabGrid.Entities.Category", "Category")
+                        .WithMany("Vocabularies")
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
                     b.HasOne("VocabGrid.Entities.Deck", "Deck")
                         .WithMany("Flashcards")
                         .HasForeignKey("DeckId")
                         .OnDelete(DeleteBehavior.ClientCascade);
+
+                    b.Navigation("Category");
 
                     b.Navigation("Deck");
                 });
@@ -6951,6 +7909,8 @@ namespace VocabGrid.Migrations
             modelBuilder.Entity("VocabGrid.Entities.Category", b =>
                 {
                     b.Navigation("UserCategories");
+
+                    b.Navigation("Vocabularies");
                 });
 
             modelBuilder.Entity("VocabGrid.Entities.Deck", b =>
