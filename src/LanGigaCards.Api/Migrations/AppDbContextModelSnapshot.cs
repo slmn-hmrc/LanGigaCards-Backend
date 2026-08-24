@@ -39148,6 +39148,10 @@ namespace LanGigaCards.Api.Migrations
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
 
+                    b.Property<string>("LanguageCode")
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
+
                     b.Property<string>("StarterKey")
                         .HasMaxLength(40)
                         .HasColumnType("nvarchar(40)");
@@ -47272,6 +47276,9 @@ namespace LanGigaCards.Api.Migrations
                     b.Property<int?>("ConceptId")
                         .HasColumnType("int");
 
+                    b.Property<double>("Difficulty")
+                        .HasColumnType("float");
+
                     b.Property<double>("EaseFactor")
                         .HasColumnType("float");
 
@@ -47296,6 +47303,9 @@ namespace LanGigaCards.Api.Migrations
 
                     b.Property<int>("ReviewCount")
                         .HasColumnType("int");
+
+                    b.Property<double>("Stability")
+                        .HasColumnType("float");
 
                     b.Property<int>("UserID")
                         .HasColumnType("int");
